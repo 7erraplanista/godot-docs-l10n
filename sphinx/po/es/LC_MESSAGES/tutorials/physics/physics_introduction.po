@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -436,8 +436,8 @@ msgid ""
 "\"Friction\", or \"Bounce\", which can be set in the Inspector."
 msgstr ""
 "Puedes modificar el comportamiento de un rigid body (cuerpo rígido) mediante "
-"propiedades como \"Mass\" (masa), \"Friction\"(fricción), o "
-"\"Bounce\" (rebote/elasticidad), estas pueden configurar en el Inspector."
+"propiedades como \"Mass\" (masa), \"Friction\"(fricción), o \"Bounce\" "
+"(rebote/elasticidad), estas pueden configurar en el Inspector."
 
 msgid ""
 "The body's behavior is also affected by the world's properties, as set in "

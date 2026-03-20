@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -38,12 +38,14 @@ msgstr ""
 "Android. Los siguientes pasos detallan lo que se necesita para configurar el "
 "motor y el SDK de Android."
 
-msgid "Install OpenJDK 11"
+#, fuzzy
+msgid "Install OpenJDK 17"
 msgstr "Instalar OpenJDK 11"
 
+#, fuzzy
 msgid ""
-"Download and install  `OpenJDK 11 <https://adoptium.net/?"
-"variant=openjdk11>`__."
+"Download and install  `OpenJDK 17 <https://adoptium.net/?"
+"variant=openjdk17>`__."
 msgstr ""
 "Descarga e instala `OpenJDK 11 <https://adoptium.net/?variant=openjdk11>`__."
 
@@ -53,9 +55,10 @@ msgstr "Descargar el SDK de Android"
 msgid "Download and install the Android SDK."
 msgstr "Descargar e instalar el Android SDK."
 
+#, fuzzy
 msgid ""
-"You can install it using `Android Studio version 4.1 or later <https://"
-"developer.android.com/studio/>`__."
+"You can install the Android SDK using `Android Studio version 4.1 or later "
+"<https://developer.android.com/studio/>`__."
 msgstr ""
 "Puedes instalarlo usando `Android Studio versión 4.1 o superior <https://"
 "developer.android.com/studio/>`__."
@@ -78,10 +81,12 @@ msgstr ""
 msgid "Android SDK Platform-Tools version 30.0.5 or later"
 msgstr "Android SDK Platform-Tools versión 30.0.5 o posterior"
 
-msgid "Android SDK Build-Tools version 30.0.3"
+#, fuzzy
+msgid "Android SDK Build-Tools version 34.0.0"
 msgstr "Android SDK Build-Tools versión 30.0.3"
 
-msgid "Android SDK Platform 31"
+#, fuzzy
+msgid "Android SDK Platform 34"
 msgstr "Android SDK Platform 31"
 
 msgid "Android SDK Command-line Tools (latest)"
@@ -93,9 +98,10 @@ msgstr "CMake versión 3.10.2.4988404"
 msgid "NDK version r23c (23.2.8568313)"
 msgstr "NDK version r23c (23.2.8568313)*"
 
+#, fuzzy
 msgid ""
-"You can install it using the `command line tools <https://developer.android."
-"com/studio/#command-tools>`__."
+"Alternatively, you can install the Android SDK using the `command line tools "
+"<https://developer.android.com/studio/#command-tools>`__."
 msgstr ""
 "Puedes instalarlo usando las`herramientas de línea de coomando <https://"
 "developer.android.com/studio/>`__."

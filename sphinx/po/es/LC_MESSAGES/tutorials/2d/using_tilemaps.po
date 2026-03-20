@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -322,9 +322,10 @@ msgstr ""
 "para controlar qué tile se utiliza para dibujar en base al contenido de las "
 "celdas adyacentes."
 
+#, fuzzy
 msgid ""
 "Click \"New Autotile\" and drag to select the tiles you wish to use. You can "
-"add collisions, occlusion, navigation shapes, tile priorties, and select an "
+"add collisions, occlusion, navigation shapes, tile priorities, and select an "
 "icon tile in the same manner as for atlas tiles."
 msgstr ""
 "Haz clic en \"Nuevo Autotile\" y arrástralo para seleccionar los tiles que "

@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -232,8 +232,9 @@ msgstr ""
 "un objeto, pero la usaremos aquí para ayudar a conseguir un bonito efecto "
 "acuático."
 
+#, fuzzy
 msgid ""
-"In order to add fresnal reflectance, we will compute a fresnel term in our "
+"In order to add fresnel reflectance, we will compute a fresnel term in our "
 "fragment shader. Here, we aren't going to use a real fresnel term for "
 "performance reasons. Instead, we'll approximate it using the dot product of "
 "the ``NORMAL`` and ``VIEW`` vectors. The ``NORMAL`` vector points away from "

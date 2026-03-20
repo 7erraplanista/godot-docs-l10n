@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -228,9 +228,8 @@ msgid ""
 "Every node of the newly added scene, will receive the \"enter_tree\" "
 "notification ( _enter_tree() callback in GDScript) in top-to-bottom order."
 msgstr ""
-"Cada nodo de la nueva escena añadida recibirá la notificación "
-"\"enter_tree\" (llamada de retorno _enter_tree() en GDScript) en orden "
-"descendente."
+"Cada nodo de la nueva escena añadida recibirá la notificación \"enter_tree\" "
+"(llamada de retorno _enter_tree() en GDScript) en orden descendente."
 
 msgid ""
 "An extra notification, \"ready\" ( _ready() callback in GDScript) is "
@@ -270,13 +269,14 @@ msgstr ""
 "equivalente :ref:`SceneTree.change_scene_to(PackedScene scene) "
 "<class_SceneTree_method_change_scene_to>`:"
 
+#, fuzzy
 msgid ""
 "These are quick and useful ways to switch scenes but have the drawback that "
 "the game will stall until the new scene is loaded and running. At some point "
 "in the development of your game, it may be preferable to create proper "
-"loading screens with progress bar, animated indicators or thread "
-"(background) loading. This must be done manually using autoloads (see next "
-"chapter) and :ref:`doc_background_loading`."
+"loading screens with progress bar, animated indicators or threaded "
+"(background) loading. This must be done manually using :ref:"
+"`doc_singletons_autoload` and :ref:`doc_background_loading`."
 msgstr ""
 "Esta es una forma rápida y útil de cambiar de escena, pero tiene el "
 "inconveniente de que el juego se detendrá hasta que la nueva escena se "

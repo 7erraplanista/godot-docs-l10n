@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -23,10 +23,11 @@ msgstr "Optimización de CPU"
 msgid "Measuring performance"
 msgstr "Medición de desempeño"
 
+#, fuzzy
 msgid ""
 "We have to know where the \"bottlenecks\" are to know how to speed up our "
 "program. Bottlenecks are the slowest parts of the program that limit the "
-"rate that everything can progress. Focussing on bottlenecks allows us to "
+"rate that everything can progress. Focusing on bottlenecks allows us to "
 "concentrate our efforts on optimizing the areas which will give us the "
 "greatest speed improvement, instead of spending a lot of time optimizing "
 "functions that will lead to small performance improvements."

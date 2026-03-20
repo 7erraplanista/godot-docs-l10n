@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -110,9 +110,10 @@ msgstr ""
 "nombres de tipo integrados listados en la siguiente sección tambien son "
 "reservados."
 
+#, fuzzy
 msgid ""
 "Keywords are defined in the `GDScript tokenizer <https://github.com/"
-"godotengine/godot/blob/master/modules/gdscript/gdscript_tokenizer.cpp>`_ in "
+"godotengine/godot/blob/3.6/modules/gdscript/gdscript_tokenizer.cpp>`_ in "
 "case you want to take a look under the hood."
 msgstr ""
 "Las palabras clave están definidas en el `GDScript tokenizer <https://github."
@@ -296,8 +297,11 @@ msgstr "Define funciones setter y getter para una variable."
 msgid "breakpoint"
 msgstr "breakpoint"
 
-msgid "Editor helper for debugger breakpoints."
-msgstr "Editor helper para depurar puntos de ruptura."
+msgid ""
+"Editor helper for debugger breakpoints. Unlike breakpoints created by "
+"clicking in the gutter, ``breakpoint`` is stored in the script itself. This "
+"makes it persistent across different machines when using version control."
+msgstr ""
 
 msgid "preload"
 msgstr "precarga"
@@ -2150,3 +2154,6 @@ msgstr ""
 
 msgid "Translation status"
 msgstr "Estado de traducción"
+
+#~ msgid "Editor helper for debugger breakpoints."
+#~ msgstr "Editor helper para depurar puntos de ruptura."

@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -180,12 +180,13 @@ msgstr ""
 "campo **Application → Icon**, seleccionar la imagen deseada en formato ICO "
 "como icono de archivo."
 
+#, fuzzy
 msgid ""
 "If rcedit fails to change the icon, you can instead :ref:`compile your own "
 "Windows export templates <doc_compiling_for_windows>` with the icon changed. "
 "To do so, replace `platform/windows/godot.ico <https://github.com/"
-"godotengine/godot/blob/master/platform/windows/godot.ico>`__ with your own "
-"ICO file *before* compiling export templates."
+"godotengine/godot/blob/3.6/platform/windows/godot.ico>`__ with your own ICO "
+"file *before* compiling export templates."
 msgstr ""
 "Si rcedit falla en cambiar el icono, puedes en su lugar :ref:`compile your "
 "own Windows export templates <doc_compiling_for_windows>` con el icono "

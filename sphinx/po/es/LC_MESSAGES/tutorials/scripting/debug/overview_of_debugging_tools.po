@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -166,6 +166,22 @@ msgstr ""
 "**Depurador** del depurador."
 
 msgid ""
+"You can create a breakpoint by clicking the gutter in the left of the script "
+"editor (on the left of the line numbers). When hovering this gutter, you "
+"will see a transparent red dot appearing, which turns into an opaque red dot "
+"after the breakpoint is placed by clicking. Click the red dot again to "
+"remove the breakpoint. Breakpoints created this way persist across editor "
+"restarts, even if the script wasn't saved when exiting the editor."
+msgstr ""
+
+msgid ""
+"You can also use the ``breakpoint`` keyword in GDScript to create a "
+"breakpoint that is stored in the script itself. Unlike breakpoints created "
+"by clicking in the gutter, this keyword-based breakpoint is persistent "
+"across different machines when using version control."
+msgstr ""
+
+msgid ""
 "The **Break** button causes a break in the script like a breakpoint would. "
 "**Continue** makes the game continue after pausing at a breakpoint. **Step "
 "Over** goes to the next line of code, and **Step Into** goes into a function "
@@ -185,6 +201,12 @@ msgstr ""
 "La opción **Mantener el Depurador Abierto** mantiene el depurador abierto "
 "después de que una escena haya sido cerrada. Y la opción **Depurar con "
 "Editor Externo** te permite depurar tu juego con un editor externo."
+
+msgid ""
+"When the debugger breaks on a breakpoint, a green triangle arrow is visible "
+"in the script editor's gutter. This arrow indicates the line of code the "
+"debugger broke on."
+msgstr ""
 
 msgid ""
 "Breakpoints won't break on code if it's :ref:`running in a thread "

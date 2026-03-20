@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -176,8 +176,8 @@ msgid ""
 "Their usage doesn't have to be contiguous. For example, you can use only "
 "\"Fast\" and \"Slow\" from the list above."
 msgstr ""
-"Su uso no tiene que ser contiguo. Por ejemplo, puedes utilizar solo "
-"\"Fast\" (Rápido) y \"Slow\" (Lento) de la lista anterior."
+"Su uso no tiene que ser contiguo. Por ejemplo, puedes utilizar solo \"Fast\" "
+"(Rápido) y \"Slow\" (Lento) de la lista anterior."
 
 msgid ""
 "If you're adding a new enum, its values should be ordered from the fastest "

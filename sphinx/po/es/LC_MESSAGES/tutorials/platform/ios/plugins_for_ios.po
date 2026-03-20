@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -113,9 +113,10 @@ msgstr ""
 msgid "Store Kit"
 msgstr "Kit de Tienda"
 
+#, fuzzy
 msgid ""
 "Implemented in `Godot iOS InAppStore plugin <https://github.com/godotengine/"
-"godot-ios-plugins/blob/master/plugins/inappstore/in_app_store.mm>`_."
+"godot-ios-plugins/blob/3.6/plugins/inappstore/in_app_store.mm>`_."
 msgstr ""
 "`core/list.h <https://github.com/godotengine/godot/blob/master/core/list."
 "h>`__."
@@ -124,9 +125,8 @@ msgid ""
 "The Store Kit API is accessible through the ``InAppStore`` singleton. It is "
 "initialized automatically."
 msgstr ""
-"La API del Store Kit es accesible a través del singleton "
-"\"InAppStore\" (siempre estará disponible desde gdscript). Se inicializa "
-"automáticamente."
+"La API del Store Kit es accesible a través del singleton \"InAppStore\" "
+"(siempre estará disponible desde gdscript). Se inicializa automáticamente."
 
 msgid "The following methods are available and documented below:"
 msgstr ""
@@ -233,9 +233,10 @@ msgstr ""
 msgid "Game Center"
 msgstr "Centro de Juegos"
 
+#, fuzzy
 msgid ""
 "Implemented in `Godot iOS GameCenter plugin <https://github.com/godotengine/"
-"godot-ios-plugins/blob/master/plugins/gamecenter/game_center.mm>`_."
+"godot-ios-plugins/blob/3.6/plugins/gamecenter/game_center.mm>`_."
 msgstr ""
 "`scene/audio/audioplayer.cpp <https://github.com/godotengine/godot/blob/"
 "master/scene/audio/audio_player.cpp>`__."

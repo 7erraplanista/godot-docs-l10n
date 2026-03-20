@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -69,8 +69,8 @@ msgstr ""
 "propiedad \"Text\" en la sección \"Bb Code\" (``bbcode_text``). Al escribir "
 "en esta propiedad se activará el análisis sintáctico de su marcado para dar "
 "formato al texto según lo solicitado. Antes de que esto ocurra, necesita "
-"activar la casilla de verificación \"Enabled\" en la sección \"Bb "
-"Code\" (``bbcode_enabled``)."
+"activar la casilla de verificación \"Enabled\" en la sección \"Bb Code\" "
+"(``bbcode_enabled``)."
 
 msgid ""
 "For example, ``BBCode [color=blue]blue[/color]`` would render the word "

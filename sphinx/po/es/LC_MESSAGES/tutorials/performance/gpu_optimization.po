@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -204,8 +204,9 @@ msgstr ""
 "En el peor de los casos, use atlas para disminuir la cantidad de cambios de "
 "textura."
 
+#, fuzzy
 msgid ""
-"**Reusing Shaders:** If materials can't be reused, at least try to re-use "
+"**Reusing Shaders:** If materials can't be reused, at least try to reuse "
 "shaders. Note: shaders are automatically reused between SpatialMaterials "
 "that share the same configuration (features that are enabled or disabled "
 "with a check box) even if they have different parameters."

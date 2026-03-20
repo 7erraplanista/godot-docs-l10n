@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -85,12 +85,14 @@ msgstr ""
 msgid "Gradle (will be downloaded and installed automatically if missing)."
 msgstr "Gradle (se descargará e instalará automáticamente si falta)."
 
-msgid "JDK 11 (either OpenJDK or Oracle JDK)."
+#, fuzzy
+msgid "JDK 17 (either OpenJDK or Oracle JDK)."
 msgstr "JDK 11 (puede ser OpenJDK u Oracle JDK)."
 
+#, fuzzy
 msgid ""
-"You can download a build from `ojdkbuild <https://github.com/ojdkbuild/"
-"ojdkbuild>`_."
+"You can download a build from `Adoptium <https://adoptium.net/?"
+"variant=openjdk17>`_."
 msgstr ""
 "Puedes descargar una compilación desde `ojdkbuild <https://github.com/"
 "ojdkbuild/ojdkbuild>`_."
@@ -340,7 +342,8 @@ msgstr ""
 "Verifica que el almacén de claves de depuración (debug keystore) esté "
 "correctamente generado."
 
-msgid "Check that the jarsigner executable is from JDK 8."
+#, fuzzy
+msgid "Check that the jarsigner executable is from JDK 17."
 msgstr "Revisar que el ejecutable jarsigner es de JDK 8."
 
 msgid ""

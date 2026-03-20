@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -54,16 +54,18 @@ msgstr ""
 msgid "References:"
 msgstr "Referencias:"
 
+#, fuzzy
 msgid ""
-"`servers/audio/audio_stream.h <https://github.com/godotengine/godot/blob/"
-"master/servers/audio/audio_stream.h>`__"
+"`servers/audio/audio_stream.h <https://github.com/godotengine/godot/blob/3.6/"
+"servers/audio/audio_stream.h>`__"
 msgstr ""
 "`servers/audio/audio_stream.h <https://github.com/godotengine/godot/blob/"
 "master/servers/audio/audio_stream.h>`__"
 
+#, fuzzy
 msgid ""
-"`scene/audio/audioplayer.cpp <https://github.com/godotengine/godot/blob/"
-"master/scene/audio/audio_player.cpp>`__"
+"`scene/audio/audio_stream_player.cpp <https://github.com/godotengine/godot/"
+"blob/3.6/scene/audio/audio_stream_player.cpp>`__"
 msgstr ""
 "`scene/audio/audioplayer.cpp <https://github.com/godotengine/godot/blob/"
 "master/scene/audio/audio_player.cpp>`__"
@@ -150,9 +152,10 @@ msgstr ""
 "``_mix_internal`` para obtener AudioFrames y ``get_stream_sampling_rate`` "
 "para obtener la frecuencia de mezcla actual."
 
+#, fuzzy
 msgid ""
-"`core/math/audio_frame.h <https://github.com/godotengine/godot/blob/master/"
-"core/math/audio_frame.h>`__"
+"`core/math/audio_frame.h <https://github.com/godotengine/godot/blob/3.6/core/"
+"math/audio_frame.h>`__"
 msgstr ""
 "`core/math/audio_frame.h <https://github.com/godotengine/godot/blob/master/"
 "core/math/audio_frame.h>`__"

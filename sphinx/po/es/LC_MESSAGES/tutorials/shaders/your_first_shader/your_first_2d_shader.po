@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -56,13 +56,9 @@ msgstr ""
 msgid "Setup"
 msgstr "Organización"
 
+#, fuzzy
 msgid ""
-":ref:`CanvasItem <doc_canvas_item_shader>` shaders are used to draw all 2D"
-msgstr ""
-":ref:`CanvasItem <doc_canvas_item_shader>` los shaders se utilizan para "
-"dibujar todo en 2D"
-
-msgid ""
+":ref:`CanvasItem shaders <doc_canvas_item_shader>` are used to draw all 2D "
 "objects in Godot, while :ref:`Spatial <doc_spatial_shader>` shaders are used "
 "to draw all 3D objects."
 msgstr ""
@@ -393,3 +389,9 @@ msgstr ""
 
 msgid "Translation status"
 msgstr "Estado de traducción"
+
+#~ msgid ""
+#~ ":ref:`CanvasItem <doc_canvas_item_shader>` shaders are used to draw all 2D"
+#~ msgstr ""
+#~ ":ref:`CanvasItem <doc_canvas_item_shader>` los shaders se utilizan para "
+#~ "dibujar todo en 2D"

@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -443,9 +443,10 @@ msgstr ""
 "en órbita. Estos se hacen definitivamente usando ángulos, porque *quieres* "
 "que las transformaciones ocurran en un orden específico."
 
+#, fuzzy
 msgid ""
 "For such cases, keep the angles and rotations *outside* the transform and "
-"set them every frame. Don't try to retrieve and re-use them because the "
+"set them every frame. Don't try to retrieve and reuse them because the "
 "transform is not meant to be used this way."
 msgstr ""
 "En estos casos, mantén los ángulos y rotaciones *fuera* del transform y "

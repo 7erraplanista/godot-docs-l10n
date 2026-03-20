@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -266,9 +266,10 @@ msgstr ""
 "Si se supone que el cartel debe emitir su propia luz, activa la opción "
 "**Flags > Unshaded** para mejorar el rendimiento de renderizado."
 
+#, fuzzy
 msgid ""
 "See :ref:`doc_viewports` and the `GUI in 3D demo <https://github.com/"
-"godotengine/godot-demo-projects/tree/master/viewport/gui_in_3d>`__ for more "
+"godotengine/godot-demo-projects/tree/3.5/viewport/gui_in_3d>`__ for more "
 "information on setting this up."
 msgstr ""
 "Consulta :ref:`doc_viewports` y el `demo de GUI en 3D <https://github.com/"

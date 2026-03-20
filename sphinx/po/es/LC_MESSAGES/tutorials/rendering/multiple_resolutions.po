@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -649,6 +649,14 @@ msgstr ""
 "`doc_multiple_resolutions_reducing_aliasing_on_downsampling` para reducir el "
 "efecto de aliasing."
 
+msgid ""
+"To better support tablets and foldable phones (which frequently feature "
+"displays with aspect ratios close to 4:3), consider using a base resolution "
+"that has a 4:3 aspect ratio while following the rest of the instructions "
+"here. For instance, you can set the base window width to ``1280`` and the "
+"base window height to ``960``."
+msgstr ""
+
 msgid "Mobile game in portrait mode"
 msgstr "Juego móvil en modo vertical"
 
@@ -685,6 +693,14 @@ msgid "Set **Display > Window > Handheld > Orientation** to ``portrait``."
 msgstr ""
 "Establece **Display > Window > Handheld > Orientation** en ``portrait`` "
 "(vertical)."
+
+msgid ""
+"To better support tablets and foldable phones (which frequently feature "
+"displays with aspect ratios close to 4:3), consider using a base resolution "
+"that has a 3:4 aspect ratio while following the rest of the instructions "
+"here. For instance, you can set the base window width to ``960`` and the "
+"base window height to ``1280``."
+msgstr ""
 
 msgid "Non-game application"
 msgstr "Aplicación no jugable"
@@ -875,9 +891,10 @@ msgstr ""
 "ViewportContainer es que permite habilitar el filtrado lineal. Esto hace que "
 "las vistas 3D escaladas se vean mejor en muchos casos."
 
+#, fuzzy
 msgid ""
 "See the `3D viewport scaling demo <https://github.com/godotengine/godot-demo-"
-"projects/tree/master/viewport/3d_scaling>`__ for examples."
+"projects/tree/3.5/viewport/3d_scaling>`__ for examples."
 msgstr ""
 "Ver `demostración de escalado del viewport 3D <https://github.com/"
 "godotengine/godot-demo-projects/tree/master/viewport/3d_scaling>`__ para "

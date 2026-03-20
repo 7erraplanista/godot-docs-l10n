@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -103,13 +103,33 @@ msgstr ""
 "la física o la inteligencia artificial al área local y acelerar tanto el "
 "renderizado como estos aspectos."
 
+#, fuzzy
+msgid ""
+"However, there are easier ways to take advantage of occlusion. Godot "
+"includes two built-in systems to automate occlusion culling:"
+msgstr ""
+"Sin embargo, hay una forma mucho más fácil de aprovechar la occlusión. Godot "
+"cuenta con un avanzado sistema de renderizado por portales, que puede "
+"realizar culling de occlusión desde cámaras y luces. Consulta la "
+"documentación \":ref:`doc_rooms_and_portals`\" para obtener más información "
+"al respecto."
+
+msgid "Occluders"
+msgstr ""
+
+msgid ""
+"Occluder nodes can manually be placed in a scene. These will automatically "
+"hide objects that are behind the occluder. See :ref:`Occluder Nodes "
+"<doc_occluders>`."
+msgstr ""
+
 msgid "Portal Rendering"
 msgstr "Renderizado por Portales"
 
+#, fuzzy
 msgid ""
-"However, there is a much easier way to take advantage of occlusion. Godot "
-"features an advanced portal rendering system, which can perform occlusion "
-"culling from cameras and lights. See :ref:`doc_rooms_and_portals`."
+"Godot features an advanced portal rendering system, which can perform "
+"occlusion culling from cameras and lights. See :ref:`doc_rooms_and_portals`."
 msgstr ""
 "Sin embargo, hay una forma mucho más fácil de aprovechar la occlusión. Godot "
 "cuenta con un avanzado sistema de renderizado por portales, que puede "
@@ -202,6 +222,12 @@ msgstr ""
 "una gran cantidad de árboles a lo lejos. Existen varias estrategias para "
 "reemplazar modelos a diferentes distancias. Puede usar modelos con polígonos "
 "mas bajos o usar transparencia para simular geometrías más complejas."
+
+msgid ""
+"You can either implement LOD manually, or make use of the ``LOD`` node, "
+"which automates much of the process. See the :ref:`Level of Detail "
+"<doc_level_of_detail>` documentation."
+msgstr ""
 
 msgid "Billboards and imposters"
 msgstr "Vallas publicitarias e impostores"

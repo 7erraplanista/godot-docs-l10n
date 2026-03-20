@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -105,8 +105,9 @@ msgstr ""
 "``bin``. Su nombre será ``godot.javascript.opt.zip`` para la versión final o "
 "``godot.javascript.opt.debug.zip`` para la versión de depuración."
 
+#, fuzzy
 msgid ""
-"Finally, rename the zip archive to ``webassembly_release.zip`` for the "
+"Finally, rename the ZIP archive to ``webassembly_release.zip`` for the "
 "release template::"
 msgstr ""
 "Finalmente, renombra el archivo zip a ``webassembly_release.zip`` para la "
@@ -145,16 +146,18 @@ msgstr ""
 "``bin``. Su nombre tendrá el sufijo ``.threads`` o ``.gdnative`` según la "
 "opción que hayas habilitado."
 
+#, fuzzy
 msgid ""
-"Finally, rename the zip archives to ``webassembly_release_threads.zip`` and "
-"``webassembly_release_gdnative.zip`` for the release template::"
+"Finally, rename the ZIP archives to ``webassembly_threads_release.zip`` and "
+"``webassembly_gdnative_release.zip`` for the release template::"
 msgstr ""
 "Finalmente, renombra los archivos zip a ``webassembly_release_threads.zip`` "
 "y ``webassembly_release_gdnative.zip`` para la plantilla de versión final "
 "con hilos (threads) y GDNative respectivamente::"
 
+#, fuzzy
 msgid ""
-"And ``webassembly_debug_threads.zip`` and ``webassembly_debug_gdnative.zip`` "
+"And ``webassembly_threads_debug.zip`` and ``webassembly_gdnative_debug.zip`` "
 "for the debug template::"
 msgstr ""
 "Y ``webassembly_debug_threads.zip`` y ``webassembly_debug_gdnative.zip`` "
@@ -174,10 +177,11 @@ msgstr ""
 "hilos (threads) y no se recomienda sobre la compilación nativa. Puedes "
 "construir el editor con el siguiente comando::"
 
+#, fuzzy
 msgid ""
 "Once finished, the resulting file will be placed in the ``bin`` "
 "subdirectory. Its name will be ``godot.javascript.opt.tools.threads.zip``. "
-"You can upload the zip content to your web server and visit it with your "
+"You can upload the ZIP content to your web server and visit it with your "
 "browser to use the editor."
 msgstr ""
 "Una vez terminado, el archivo resultante se ubicará en el subdirectorio "

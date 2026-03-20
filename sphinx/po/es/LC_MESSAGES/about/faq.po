@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -58,9 +58,10 @@ msgstr ""
 "Eres libre de modificar, distribuir, redistribuir y mezclar Godot como "
 "quieras, por cualquier razón, ya sea no comercial o comercialmente."
 
+#, fuzzy
 msgid ""
 "All the contents of this accompanying documentation are published under the "
-"permissive Creative Commons Attribution 3.0 (`CC-BY 3.0 <https://"
+"permissive Creative Commons Attribution 3.0 (`CC BY 3.0 <https://"
 "creativecommons.org/licenses/by/3.0/>`_) license, with attribution to \"Juan "
 "Linietsky, Ariel Manzur and the Godot Engine community.\""
 msgstr ""
@@ -500,8 +501,9 @@ msgstr ""
 "Haz click derecho sobre el archivo ejecutable de Godot y selecciona **Crear "
 "acceso directo**."
 
+#, fuzzy
 msgid ""
-"Move the created shortcut to ``%LOCALAPPDATA%\\Microsoft\\Windows\\Start "
+"Move the created shortcut to ``%APPDATA%\\Microsoft\\Windows\\Start "
 "Menu\\Programs``. This is the user-wide location for shortcuts that will "
 "appear in the Start menu. You can also pin Godot in the task bar by right-"
 "clicking the executable and choosing **Pin to Task Bar**."
@@ -1017,14 +1019,6 @@ msgstr ""
 "la CPU y la GPU."
 
 msgid ""
-"That said, we wouldn't recommend using Godot to create a *mobile* "
-"application since low-processor mode isn't supported on mobile platforms yet."
-msgstr ""
-"Dicho esto, no recomendaríamos usar Godot para crear una aplicación "
-"\"móvil\" ya que el modo de bajo-procesamiento no está soportado en "
-"plataformas móviles aún."
-
-msgid ""
 "Check out `Material Maker <https://github.com/RodZill4/material-maker>`__ "
 "and `Pixelorama <https://github.com/Orama-Interactive/Pixelorama>`__ for "
 "examples of open source applications made with Godot."
@@ -1251,3 +1245,12 @@ msgstr ""
 
 msgid "Translation status"
 msgstr "Estado de traducción"
+
+#~ msgid ""
+#~ "That said, we wouldn't recommend using Godot to create a *mobile* "
+#~ "application since low-processor mode isn't supported on mobile platforms "
+#~ "yet."
+#~ msgstr ""
+#~ "Dicho esto, no recomendaríamos usar Godot para crear una aplicación "
+#~ "\"móvil\" ya que el modo de bajo-procesamiento no está soportado en "
+#~ "plataformas móviles aún."

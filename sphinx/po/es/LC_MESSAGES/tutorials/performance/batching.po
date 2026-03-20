@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -53,8 +53,8 @@ msgid ""
 "In 2D, we need to tell the GPU to render a series of primitives (rectangles, "
 "lines, polygons etc). The most obvious technique is to tell the GPU to "
 "render one primitive at a time, telling it some information such as the "
-"texture used, the material, the position, size, etc. then saying \"Draw!"
-"\" (this is called a draw call)."
+"texture used, the material, the position, size, etc. then saying \"Draw!\" "
+"(this is called a draw call)."
 msgstr ""
 "En 2D, necesitamos decirle a la GPU que renderice una serie de primitivas "
 "(rectángulos, líneas, polígonos, etc.). La técnica más obvia es decirle a la "

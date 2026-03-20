@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -49,9 +49,10 @@ msgstr "Referencias"
 msgid ":ref:`ResourceLoader<class_resourceloader>`"
 msgstr ":ref:`ResourceLoader<class_resourceloader>`"
 
+#, fuzzy
 msgid ""
-"`core/io/resource_loader.cpp <https://github.com/godotengine/godot/blob/"
-"master/core/io/resource_loader.cpp>`_"
+"`core/io/resource_loader.cpp <https://github.com/godotengine/godot/blob/3.6/"
+"core/io/resource_loader.cpp>`_"
 msgstr ""
 "`core/io/resource_loader.cpp <https://github.com/godotengine/godot/blob/"
 "master/core/io/resource_loader.cpp>`_"
@@ -80,9 +81,10 @@ msgstr "Imagenes raster"
 msgid "ImageFormatLoader should be used to load images."
 msgstr "ImageFormatLoader se deve usar para cargar imagenes."
 
+#, fuzzy
 msgid ""
-"`core/io/image_loader.h <https://github.com/godotengine/godot/blob/master/"
-"core/io/image_loader.h>`_"
+"`core/io/image_loader.h <https://github.com/godotengine/godot/blob/3.6/core/"
+"io/image_loader.h>`_"
 msgstr ""
 "`core/io/image_loader.h <https://github.com/godotengine/godot/blob/master/"
 "core/io/image_loader.h>`_"
@@ -168,9 +170,10 @@ msgstr ""
 "`streambuf <http://www.cplusplus.com/reference/streambuf/streambuf/?"
 "kw=streambuf>`_"
 
+#, fuzzy
 msgid ""
-"`core/io/fileaccess.h <https://github.com/godotengine/godot/blob/master/core/"
-"os/file_access.h>`_"
+"`core/io/fileaccess.h <https://github.com/godotengine/godot/blob/3.6/core/os/"
+"file_access.h>`_"
 msgstr ""
 "`core/io/fileaccess.h <https://github.com/godotengine/godot/blob/master/core/"
 "os/file_access.h>`_"

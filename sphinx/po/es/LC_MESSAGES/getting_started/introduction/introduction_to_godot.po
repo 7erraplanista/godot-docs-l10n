@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -74,8 +74,9 @@ msgstr ""
 msgid "What can the engine do?"
 msgstr "¿Qué puede hacer el motor?"
 
+#, fuzzy
 msgid ""
-"Godot was initially developed in-house by an Argentinan game studio. Its "
+"Godot was initially developed in-house by an Argentinian game studio. Its "
 "development started in 2001, and the engine was rewritten and improved "
 "tremendously since its open-source release in 2014."
 msgstr ""

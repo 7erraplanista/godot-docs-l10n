@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -42,11 +42,12 @@ msgstr ""
 "personalizar el puntero del mouse. El segundo modo da más opciones pero "
 "implica scripting."
 
+#, fuzzy
 msgid ""
 "You could display a \"software\" mouse cursor by hiding the mouse cursor and "
-"moving a Sprite to the cursor position in a ``_process`` method, but this "
-"will add at least one frame of latency compared to an \"hardware\" mouse "
-"cursor. Therefore, it's recommended to use the approach described here "
+"moving a Sprite2D to the cursor position in a ``_process()`` method, but "
+"this will add at least one frame of latency compared to an \"hardware\" "
+"mouse cursor. Therefore, it's recommended to use the approach described here "
 "whenever possible."
 msgstr ""
 "Podrías mostrar un cursor de ratón tipo \"software\" ocultando el cursor del "
@@ -78,15 +79,22 @@ msgstr ""
 "ratón. Custom Hotspot es el punto de la imagen que te gustaría usar como "
 "punto de detección del cursor."
 
-msgid "The custom image **must** be less than 256x256."
-msgstr "La imagen personalizada **debe** ser menor a 256x256."
+msgid ""
+"The custom image **must** be 256×256 pixels at most. To avoid rendering "
+"issues, sizes lower than or equal to 128×128 are recommended."
+msgstr ""
+
+msgid "On the web platform, the maximum allowed cursor image size is 128×128."
+msgstr ""
 
 msgid "Create a Node and attach the following script."
 msgstr "Crea un Node y anéxale el siguiente script."
 
+#, fuzzy
 msgid ""
 "Check :ref:`Input.set_custom_mouse_cursor() "
-"<class_Input_method_set_custom_mouse_cursor>`."
+"<class_Input_method_set_custom_mouse_cursor>`'s documentation for more "
+"information on usage and platform-specific caveats."
 msgstr ""
 "Revisa :ref:`Input.set_custom_mouse_cursor() "
 "<class_Input_method_set_custom_mouse_cursor>`."
@@ -115,3 +123,6 @@ msgstr ""
 
 msgid "Translation status"
 msgstr "Estado de traducción"
+
+#~ msgid "The custom image **must** be less than 256x256."
+#~ msgstr "La imagen personalizada **debe** ser menor a 256x256."

@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -72,13 +72,14 @@ msgstr ""
 msgid "Truevision Targa (``.tga``)"
 msgstr "Truevision Targa (``.tga``)"
 
+#, fuzzy
 msgid ""
-"SVG (``.svg``, ``.svgz``) - SVGs are rasterized using `NanoSVG <https://"
-"github.com/memononen/nanosvg>`__ when importing them. Support is limited; "
-"complex vectors may not render correctly. For complex vectors, rendering "
-"them to PNGs using Inkscape is often a better solution. This can be "
-"automated thanks to its `command-line interface <https://wiki.inkscape.org/"
-"wiki/index.php/Using_the_Command_Line#Export_files>`__."
+"SVG (``.svg``) - SVGs are rasterized using `NanoSVG <https://github.com/"
+"memononen/nanosvg>`__ when importing them. Support is limited; complex "
+"vectors may not render correctly. For complex vectors, rendering them to "
+"PNGs using Inkscape is often a better solution. This can be automated thanks "
+"to its `command-line interface <https://wiki.inkscape.org/wiki/index.php/"
+"Using_the_Command_Line#Export_files>`__."
 msgstr ""
 "SVG (``.svg``, ``.svgz``) - Los SVG son rasterizados usando `NanoSVG "
 "<https://github.com/memononen/nanosvg>`__ cuando se los importa. El soporte "

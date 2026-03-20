@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -484,6 +484,28 @@ msgstr ""
 "se comparten entre todas las etapas del shader, pero no son accesibles fuera "
 "del shader."
 
+msgid "Structs"
+msgstr ""
+
+msgid ""
+"Structs are compound types which can be used for better abstraction of "
+"shader code. You can declare them at the global scope like:"
+msgstr ""
+
+msgid "After declaration, you can instantiate and initialize them like:"
+msgstr ""
+
+msgid "Or use a struct constructor for the same purpose:"
+msgstr ""
+
+msgid ""
+"Structs may contain other structs or arrays, you can also instance them as a "
+"global constant:"
+msgstr ""
+
+msgid "You can also pass them to functions:"
+msgstr ""
+
 msgid "Operators"
 msgstr "Operadores"
 
@@ -639,12 +661,22 @@ msgstr ""
 msgid "Discarding"
 msgstr "Descartando"
 
+#, fuzzy
 msgid ""
-"Fragment and light functions can use the **discard** keyword. If used, the "
+"Fragment and light functions can use the ``discard`` keyword. If used, the "
 "fragment is discarded and nothing is written."
 msgstr ""
 "Las funciones fragment y light pueden usar la palabra clave **discard**. Si "
 "es utilizada, el fragment será descartado y nada será escrito."
+
+msgid ""
+"Beware that ``discard`` has a performance cost when used, as it will prevent "
+"the depth prepass from being effective on any surfaces using the shader. "
+"Also, a discarded pixel still needs to be rendered in the vertex shader, "
+"which means a shader that uses ``discard`` on all of its pixels is still "
+"more expensive to render compared to not rendering any object in the first "
+"place."
+msgstr ""
 
 msgid "Functions"
 msgstr "Funciones"
@@ -656,9 +688,12 @@ msgstr ""
 "Es posible definir cualquier función en un shader de Godot. Estas llevan la "
 "siguiente sintaxis:"
 
+#, fuzzy
 msgid ""
 "You can only use functions that have been defined above (higher in the "
-"editor) the function from which you are calling them."
+"editor) the function from which you are calling them. Redefining a function "
+"that has already been defined above (or is a built-in function name) will "
+"cause an error."
 msgstr ""
 "Sólo puede utilizar las funciones que han sido definidas arriba (más arriba "
 "en el editor) la función desde la que las está llamando."
@@ -677,6 +712,14 @@ msgstr "**inout**: Significa que el argumento es pasado por referencia."
 
 msgid "Example below:"
 msgstr "Ejemplo:"
+
+msgid ""
+"Unlike GLSL, Godot's shader language does **not** support function "
+"overloading. This means that a function cannot be defined several times with "
+"different argument types or numbers of arguments. As a workaround, use "
+"different names for functions that accept a different number of arguments or "
+"arguments of different types."
+msgstr ""
 
 msgid "Varyings"
 msgstr "Varyings"

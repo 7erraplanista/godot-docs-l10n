@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -305,11 +305,11 @@ msgid ""
 "Explorer\" and selecting \"Build\"."
 msgstr ""
 "Para facilitar el flujo de trabajo, puedes abrir las \"Propiedades de la "
-"solución\" y en la sección \"Configuración\", desmarcar la opción "
-"\"Build\" (Compilar) para la aplicación. Aún así, deberás compilarla al "
-"menos una vez para generar algunos archivos necesarios. Puedes hacerlo "
-"haciendo clic con el botón derecho del ratón en el proyecto (no la solución) "
-"en el \"Explorador de soluciones\" y seleccionando \"Build\" (Compilar)."
+"solución\" y en la sección \"Configuración\", desmarcar la opción \"Build\" "
+"(Compilar) para la aplicación. Aún así, deberás compilarla al menos una vez "
+"para generar algunos archivos necesarios. Puedes hacerlo haciendo clic con "
+"el botón derecho del ratón en el proyecto (no la solución) en el "
+"\"Explorador de soluciones\" y seleccionando \"Build\" (Compilar)."
 
 msgid ""
 "Now you can just run the project and your app should open. You can also use "
@@ -317,9 +317,9 @@ msgid ""
 "kbd:`Ctrl + F5`) to make it launch faster."
 msgstr ""
 "Ahora simplemente puedes ejecutar el proyecto y tu aplicación debería "
-"abrirse. También puedes utilizar la opción \"Start Without "
-"Debugging\" (Iniciar sin depurar) del menú \"Debug\" (Depurar) o presionar :"
-"kbd:`Ctrl + F5` para que se inicie más rápido."
+"abrirse. También puedes utilizar la opción \"Start Without Debugging\" "
+"(Iniciar sin depurar) del menú \"Debug\" (Depurar) o presionar :kbd:`Ctrl + "
+"F5` para que se inicie más rápido."
 
 msgid "Translation status"
 msgstr "Estado de traducción"

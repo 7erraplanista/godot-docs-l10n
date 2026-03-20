@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,6 +27,28 @@ msgstr ""
 "Alguna vez te has preguntado si uno debe enfocarse en un problema X con una "
 "estrategia Y o Z? Este articulo cubre una variedad de temas relacionados a "
 "estos dilemas."
+
+msgid "Adding nodes and changing properties: which first?"
+msgstr ""
+
+msgid ""
+"When initializing nodes from a script at runtime, you may need to change "
+"properties such as the node's name or position. A common dilemma is, when "
+"should you change those values?"
+msgstr ""
+
+msgid ""
+"It is the best practice to change values on a node before adding it to the "
+"scene tree. Some properties setters have code to update other corresponding "
+"values, and that code can be slow! For most cases, this code has no impact "
+"on your game's performance, but in heavy use cases such as procedural "
+"generation, it can bring your game to a crawl."
+msgstr ""
+
+msgid ""
+"For these reasons, it is always a best practice to set the initial values of "
+"a node before adding it to the scene tree."
+msgstr ""
 
 msgid "Loading vs. preloading"
 msgstr "Cargar (load) vs. pre-cargar (preload)"

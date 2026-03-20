@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -73,6 +73,14 @@ msgstr ""
 msgid "For example, MyCoolNode.cs should contain a class named MyCoolNode."
 msgstr ""
 "Por ejemplo, \"MyCoolNode.cs\"debe contener una clase llamada \"MyCoolNode\"."
+
+#, fuzzy
+msgid ""
+"The C# class needs to derive a Godot class, for example ``Godot.Object``. "
+"Otherwise, the same error will occur."
+msgstr ""
+"También necesitas revisar que tu archivo ``.cs`` esté referenciado en el "
+"archivo de proyecto``.csproj``. De otro modo sucederá el mismo error."
 
 msgid ""
 "You also need to check your ``.cs`` file is referenced in the project's ``."

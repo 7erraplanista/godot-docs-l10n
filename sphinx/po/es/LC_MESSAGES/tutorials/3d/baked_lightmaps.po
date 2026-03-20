@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -164,9 +164,10 @@ msgstr ""
 "El efecto de establecer esta opción es que todas las mallas dentro de la "
 "escena tendrán sus mapas de UV2 correctamente generados."
 
+#, fuzzy
 msgid ""
 "When reusing a mesh within a scene, keep in mind that UVs will be generated "
-"for the first instance found. If the mesh is re-used with different scales "
+"for the first instance found. If the mesh is reused with different scales "
 "(and the scales are wildly different, more than half or twice), this will "
 "result in inefficient lightmaps. Don't reuse a source mesh at significantly "
 "different scales if you are planning to use lightmapping."

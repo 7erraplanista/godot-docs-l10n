@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -159,10 +159,10 @@ msgid ""
 "com/documentation/security/notarizing_macos_software_before_distribution/"
 "customizing_the_notarization_workflow>`__ to the exported project."
 msgstr ""
-"Después de que se haya completado la notarización, \"grapa el "
-"ticket\" (staple the ticket) al proyecto exportado. Puedes encontrar más "
-"información sobre cómo hacerlo en `Agregando el ticket de notarización a tu "
-"proyecto exportado <https://developer.apple.com/documentation/security/"
+"Después de que se haya completado la notarización, \"grapa el ticket\" "
+"(staple the ticket) al proyecto exportado. Puedes encontrar más información "
+"sobre cómo hacerlo en `Agregando el ticket de notarización a tu proyecto "
+"exportado <https://developer.apple.com/documentation/security/"
 "notarizing_macos_software_before_distribution/"
 "customizing_the_notarization_workflow>`__."
 

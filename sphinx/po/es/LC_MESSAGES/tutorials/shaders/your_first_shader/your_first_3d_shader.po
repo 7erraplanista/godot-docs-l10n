@@ -2,13 +2,13 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-18 14:02+0200\n"
+"POT-Creation-Date: 2026-03-15 20:20-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -186,12 +186,9 @@ msgstr ""
 "`Mesh<clase_MeshInstance>`. Esto nos dará más vértices con los que trabajar "
 "y nos permitirá añadir más detalles."
 
+#, fuzzy
 msgid ""
-":ref:`PrimitiveMeshes <class_primitivemesh>`, like PlaneMesh, only have one"
-msgstr ""
-":ref:`PrimitiveMeshes <class_primitivemesh>`, como PlaneMesh, solo tienen uno"
-
-msgid ""
+":ref:`PrimitiveMeshes <class_primitivemesh>`, like PlaneMesh, only have one "
 "surface, so instead of an array of materials there is only one. Click beside "
 "\"Material\" where it says \"[empty]\" and select \"New ShaderMaterial\". "
 "Then click the sphere that appears."
@@ -324,15 +321,13 @@ msgstr ""
 "Luego en tu NoiseTexture haz clic al lado donde dice \"Noise\" y selecciona "
 "\"New OpenSimplexNoise\"."
 
+#, fuzzy
 msgid ""
 ":ref:`OpenSimplexNoise <class_opensimplexnoise>` is used by the NoiseTexture "
-"to"
+"to generate a heightmap."
 msgstr ""
 ":ref:`OpenSimplexNoise <class_opensimplexnoise>` es usado por el "
 "NoiseTexture para"
-
-msgid "generate a heightmap."
-msgstr "generar un mapa de alturas."
 
 msgid "Once you set it up and should look like this."
 msgstr "Una vez que esté todo configurado, debería verse así."
@@ -605,3 +600,13 @@ msgstr ""
 
 msgid "Translation status"
 msgstr "Estado de traducción"
+
+#~ msgid ""
+#~ ":ref:`PrimitiveMeshes <class_primitivemesh>`, like PlaneMesh, only have "
+#~ "one"
+#~ msgstr ""
+#~ ":ref:`PrimitiveMeshes <class_primitivemesh>`, como PlaneMesh, solo tienen "
+#~ "uno"
+
+#~ msgid "generate a heightmap."
+#~ msgstr "generar un mapa de alturas."
