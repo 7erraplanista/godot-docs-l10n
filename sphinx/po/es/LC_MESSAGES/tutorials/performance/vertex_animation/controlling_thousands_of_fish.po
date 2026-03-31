@@ -2,20 +2,20 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 23:43-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "Controlling thousands of fish with Particles"
 msgstr "Controlando miles de peces con Partículas"
@@ -32,10 +32,10 @@ msgstr ""
 "mover los objetos alrededor de la escena."
 
 msgid ""
-"To make each instance move in an interesting way, we will use a :ref:"
-"`Particles <class_Particles>` node. Particles take advantage of GPU "
-"acceleration by computing and setting the per-instance information in a :ref:"
-"`Shader <class_Shader>`."
+"To make each instance move in an interesting way, we will use "
+"a :ref:`Particles <class_Particles>` node. Particles take advantage of GPU "
+"acceleration by computing and setting the per-instance information in "
+"a :ref:`Shader <class_Shader>`."
 msgstr ""
 "Para hacer que cada instancia se mueva de forma interesante, usaremos un "
 "nodo :ref:`Particles <class_Particles>`. Las partículas aprovechan la "
@@ -47,9 +47,9 @@ msgid ""
 "<class_CPUParticles>`, which do the same thing as Particles, but do not "
 "benefit from GPU acceleration."
 msgstr ""
-"Las partículas no están disponibles en GLES2, en su lugar usa :ref:"
-"`CPUParticles <class_CPUParticles>`, que hacen lo mismo que las partículas, "
-"pero no se benefician de la aceleración de la GPU."
+"Las partículas no están disponibles en GLES2, en su lugar "
+"usa :ref:`CPUParticles <class_CPUParticles>`, que hacen lo mismo que las "
+"partículas, pero no se benefician de la aceleración de la GPU."
 
 msgid ""
 "First create a Particles node. Then, under \"Draw Passes\" set the "

@@ -2,20 +2,20 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 23:16-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "Blender ESCN exporter"
 msgstr "Exportador ESCN de Blender"
@@ -74,11 +74,12 @@ msgid ""
 msgstr ""
 "Si tienes cientos de archivos de modelos, no querrás que tus artistas "
 "pierdan el tiempo exportando manualmente sus archivos blend. Para evitar "
-"esto, el exportador proporciona una función python ``io_scene_godot."
-"export(out_file_path)`` que puede ser llamada para exportar un archivo. Esto "
-"permite una fácil integración con otros sistemas de compilación. Un ejemplo "
-"de Makefile y script python que exporta todos los archivos blend en un "
-"directorio, está presente en el repositorio de Godot-Blender-exporter."
+"esto, el exportador proporciona una función python "
+"``io_scene_godot.export(out_file_path)`` que puede ser llamada para exportar "
+"un archivo. Esto permite una fácil integración con otros sistemas de "
+"compilación. Un ejemplo de Makefile y script python que exporta todos los "
+"archivos blend en un directorio, está presente en el repositorio de Godot-"
+"Blender-exporter."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -2,20 +2,20 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 23:23-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "Using an external text editor"
 msgstr "Uso de un editor de texto externo"
@@ -30,8 +30,8 @@ msgid ""
 msgstr ""
 "Godot se puede usar con un editor de texto externo, como Sublime Text o "
 "Visual Studio Code. Para habilitar un editor de texto externo, navegue a la "
-"configuración del editor relevante a través de: ``Editor -> Editor Settings -"
-"> Text Editor -> External``"
+"configuración del editor relevante a través de: ``Editor -> Editor Settings "
+"-> Text Editor -> External``"
 
 msgid ""
 "There are two fields: the executable path and command-line flags. The flags "
@@ -90,10 +90,10 @@ msgid "``{file} --line {line} --column {col}``"
 msgstr "{file} -\\-line {line} -\\-column {col}"
 
 msgid "Atom"
-msgstr ""
+msgstr "Atom"
 
 msgid "``{file}:{line}``"
-msgstr "{archivo}:{linea}"
+msgstr "``{file}:{line}``"
 
 msgid "JetBrains Rider"
 msgstr "JetBrains Rider"
@@ -114,18 +114,16 @@ msgid "``\"+call cursor({line}, {col})\" {file}``"
 msgstr "``\"+call cursor({line}, {col})\" {file}``"
 
 msgid "Emacs"
-msgstr "Emacs*"
+msgstr "Emacs"
 
 msgid "``emacs +{line}:{col} {file}``"
 msgstr "``emacs +{line}:{col} {file}``"
 
-#, fuzzy
 msgid "Sublime Text"
-msgstr "Atom / Sublime Text"
+msgstr "Sublime Text"
 
-#, fuzzy
 msgid "``{project} {file}:{line}:{column}``"
-msgstr "{project} -\\-goto {file}:{line}:{col}"
+msgstr "``{project} {file}:{line}:{column}``"
 
 msgid ""
 "For Visual Studio Code, you will have to point to the ``code.cmd`` file. For "

@@ -2,36 +2,36 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 23:08-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "Introduction to Rooms and Portals"
 msgstr "Introducción a las Salas y Portales"
 
 msgid ""
 "The rooms and portals system is an optional component of Godot that allows "
-"you to partition your 3D game levels into a series of :ref:"
-"`Room<class_Room>` s (*aka cells*), and :ref:`Portal<class_Portal>` s. "
-"Portals are openings between the rooms that the :ref:`Camera<class_Camera>` "
-"(and lights) can see through."
+"you to partition your 3D game levels into a series "
+"of :ref:`Room<class_Room>` s (*aka cells*), and :ref:`Portal<class_Portal>` "
+"s. Portals are openings between the rooms that "
+"the :ref:`Camera<class_Camera>` (and lights) can see through."
 msgstr ""
 "El sistema de salas y portales es un componente opcional de Godot que te "
-"permite dividir tus niveles de juego en una serie de :ref:"
-"`Rooms<class_Room>` (también conocidas como celdas) y :ref:"
-"`Portals<class_Portal`. Los portales son aberturas entre las salas a través "
-"de las cuales la cámara (y las luces) pueden ver."
+"permite dividir tus niveles de juego en una serie "
+"de :ref:`Rooms<class_Room>` (también conocidas como celdas) "
+"y :ref:`Portals<class_Portal`. Los portales son aberturas entre las salas a "
+"través de las cuales la cámara (y las luces) pueden ver."
 
 msgid "This allows several features:"
 msgstr "Esto permite varias características:"

@@ -2,20 +2,20 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 22:24-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "Object class"
 msgstr "Clase Object"
@@ -50,11 +50,11 @@ msgid "References:"
 msgstr "Referencias:"
 
 msgid ""
-"`core/object.h <https://github.com/godotengine/godot/blob/3.x/core/object."
-"h>`__"
+"`core/object.h <https://github.com/godotengine/godot/blob/3.x/core/"
+"object.h>`__"
 msgstr ""
-"`core/object.h <https://github.com/godotengine/godot/blob/3.x/core/object."
-"h>`__"
+"`core/object.h <https://github.com/godotengine/godot/blob/3.x/core/"
+"object.h>`__"
 
 msgid "Registering an Object"
 msgstr "Registrando un Object"
@@ -210,8 +210,8 @@ msgid ""
 "There are plenty of hints and usage flags available in object.h, give them a "
 "check."
 msgstr ""
-"Hay muchas sugerencias (hints) y banderas de uso disponibles en \"object."
-"h\", dales una revisión."
+"Hay muchas sugerencias (hints) y banderas de uso disponibles en "
+"\"object.h\", dales una revisión."
 
 msgid ""
 "Properties can also work like C# properties and be accessed from script "
@@ -322,8 +322,8 @@ msgstr ""
 "Todos los objetos en Godot tienen un método :ref:`_notification "
 "<class_Object_method__notification>` que les permite responder a "
 "devoluciones de llamada a nivel del motor que puedan estar relacionadas con "
-"ellos. Se puede encontrar más información en la página :ref:"
-"`doc_godot_notifications`."
+"ellos. Se puede encontrar más información en la "
+"página :ref:`doc_godot_notifications`."
 
 msgid "References"
 msgstr "Referencias"

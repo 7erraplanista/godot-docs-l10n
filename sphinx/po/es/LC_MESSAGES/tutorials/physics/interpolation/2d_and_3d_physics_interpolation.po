@@ -9,61 +9,65 @@ msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: 2026-03-15 20:20-0300\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2026-03-30 23:43-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
 "Language-Team: none\n"
+"Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: es\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.9\n"
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:4
 msgid "2D and 3D physics interpolation"
-msgstr ""
+msgstr "Interpolación de físicas 2D y 3D"
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:6
 msgid ""
 "Generally 2D and 3D physics interpolation work in very similar ways. "
 "However, there are a few differences, which will be described here."
 msgstr ""
+"En general la interpolación de físicas 2D y 3D funciona de forma muy "
+"parecida, pero hay algunas diferencias que se describen aquí."
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:9
 msgid "Global versus local interpolation"
-msgstr ""
+msgstr "Interpolación global frente a local"
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:11
 msgid ""
 "In 3D, physics interpolation is performed *independently* on the **global "
 "transform** of each 3D instance."
 msgstr ""
+"En 3D la interpolación de físicas se aplica *por separado* a la "
+"**transformación global** de cada instancia 3D."
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:12
 msgid ""
 "In 2D by contrast, physics interpolation is performed on the **local "
 "transform** of each 2D instance."
 msgstr ""
+"En 2D, en cambio, se aplica a la **transformación local** de cada instancia "
+"2D."
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:14
 msgid "This has some implications:"
-msgstr ""
+msgstr "Esto implica lo siguiente:"
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:16
 msgid ""
 "In 3D, it is easy to turn interpolation on and off at the level of each "
 "``Node``, via the ``physics_interpolation_mode`` property in the Inspector, "
 "which can be set to ``On``, ``Off``, or ``Inherited``."
 msgstr ""
+"En 3D es sencillo activar o desactivar la interpolación por ``Node`` con "
+"``physics_interpolation_mode`` en el inspector (``On``, ``Off`` o "
+"``Inherited``)."
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:21
 msgid ""
 "However this means that in 3D, pivots that occur in the ``SceneTree`` (due "
 "to parent child relationships) can only be interpolated **approximately** "
 "over the physics tick. In most cases this will not matter, but in some "
 "situations the interpolation can look slightly *off*."
 msgstr ""
+"En 3D los pivotes del ``SceneTree`` (jerarquía padre-hijo) solo pueden "
+"interpolarse **de forma aproximada** en cada tic de físicas. Suele ser "
+"irrelevante, pero a veces la interpolación se ve ligeramente *descolocada*."
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:22
 msgid ""
 "In 2D, interpolated local transforms are passed down to children during "
 "rendering. This means that if a parent is set to "
@@ -72,18 +76,22 @@ msgid ""
 "local transform is uninterpolated.* Controlling the on / off behaviour of 2D "
 "nodes therefore requires a little more thought and planning."
 msgstr ""
+"En 2D las transformaciones locales interpoladas se propagan a los hijos al "
+"renderizar. Si el padre tiene ``physics_interpolation_mode`` en ``On`` y el "
+"hijo en ``Off``, el hijo seguirá interpolándose si el padre se mueve: *solo "
+"la transformación local del hijo queda sin interpolar.* Gestionar encendido/"
+"apagado en 2D exige algo más de planificación."
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:23
 msgid ""
 "On the positive side, pivot behaviour in the scene tree is perfectly "
 "preserved during interpolation in 2D, which gives super smooth behaviour."
 msgstr ""
+"A favor: en 2D el comportamiento de pivotes en el árbol se conserva al "
+"interpolar, con un movimiento muy suave."
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:26
 msgid "reset_physics_interpolation()"
-msgstr ""
+msgstr "reset_physics_interpolation()"
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:28
 msgid ""
 "Whenever objects are moved to a completely new position, and interpolation "
 "is not desired (so as to prevent a \"streaking\" artefact), it is the "
@@ -92,18 +100,22 @@ msgid ""
 "enter the tree. This reduces boiler plate, and reduces the effort required "
 "to get an existing project working."
 msgstr ""
+"Si los objetos saltan a una posición nueva y no debe interpolarse (para "
+"evitar artefactos de «estela»), debe llamarse "
+"``reset_physics_interpolation()``. En 2D se llama solo al entrar los nodos "
+"en el árbol, lo que reduce código repetido y facilita adaptar proyectos "
+"existentes."
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:31
 msgid ""
 "If you move objects *after* adding to the scene tree, you will still need to "
 "call ``reset_physics_interpolation()`` as with 3D."
 msgstr ""
+"Si mueve objetos *después* de añadirlos al árbol, debe llamar "
+"``reset_physics_interpolation()`` como en 3D."
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:34
 msgid "2D Particles"
-msgstr ""
+msgstr "Partículas 2D"
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:36
 msgid ""
 "Currently only ``CPUParticles2D`` are supported for physics interpolation in "
 "2D. It is recommended to use a physics tick rate of at least 20-30 ticks per "
@@ -112,21 +124,22 @@ msgid ""
 "``CPUParticles2D`` (but keep a backup of your ``Particles2D`` in case we get "
 "these working)."
 msgstr ""
+"Por ahora solo ``CPUParticles2D`` admiten interpolación de físicas en 2D. "
+"Conviene al menos 20-30 tics de física por segundo para que se vean fluidas. "
+"``Particles2D`` (GPU) aún no se interpolan; por ahora convierta a "
+"``CPUParticles2D`` (guarde copia de ``Particles2D`` por si se soportan "
+"luego)."
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:41
 msgid "Other"
-msgstr ""
+msgstr "Otras notas"
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:43
 msgid ""
 "``get_global_transform_interpolated()`` - this is currently only available "
 "for 3D."
-msgstr ""
+msgstr "``get_global_transform_interpolated()``: por ahora solo en 3D."
 
-#: ../../docs/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.rst:44
 msgid "``MultiMeshes`` - these should be supported in both 2D and 3D."
-msgstr ""
+msgstr "``MultiMeshes``: deben funcionar en 2D y 3D."
 
-#: ../../docs/<rst_epilog>:0
 msgid "Translation status"
-msgstr ""
+msgstr "Estado de la traducción"

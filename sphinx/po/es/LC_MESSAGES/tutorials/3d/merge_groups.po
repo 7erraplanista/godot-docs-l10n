@@ -9,51 +9,51 @@ msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: 2026-03-15 20:20-0300\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2026-03-30 23:03-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
 "Language-Team: none\n"
+"Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: es\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.9\n"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:4
 msgid "MergeGroups"
-msgstr ""
+msgstr "Grupos de fusión (MergeGroups)"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:6
 msgid ""
 "The ``MergeGroup`` node allows the user to merge similar meshes so that they "
 "can be grouped into a smaller number of nodes, and render using a single "
 "draw call (per :ref:`Material <class_Material>`). This can greatly increase "
 "performance when used with care."
 msgstr ""
+"El nodo ``MergeGroup`` permite fusionar mallas similares para agruparlas en "
+"menos nodos y dibujarlas con una sola llamada de dibujo (por :ref:`Material "
+"<class_Material>`). Usado con criterio, puede mejorar mucho el rendimiento."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:12
 msgid "Explanation"
-msgstr ""
+msgstr "Explicación"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:14
 msgid ""
-"Usually individual meshes in Godot are represented by their own :ref:"
-"`VisualInstance <class_VisualInstance>` in the :ref:`SceneTree "
+"Usually individual meshes in Godot are represented by their "
+"own :ref:`VisualInstance <class_VisualInstance>` in the :ref:`SceneTree "
 "<class_SceneTree>`, such as :ref:`MeshInstance <class_MeshInstance>`. These:"
 msgstr ""
+"Normalmente cada malla en Godot está representada por su "
+"propio :ref:`VisualInstance <class_VisualInstance>` en el :ref:`SceneTree "
+"<class_SceneTree>`, por ejemplo :ref:`MeshInstance <class_MeshInstance>`. "
+"Estas instancias:"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:19
 msgid "Move independently"
-msgstr ""
+msgstr "Se mueven de forma independiente"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:20
 msgid "Cull independently"
-msgstr ""
+msgstr "Se descartan por culling de forma independiente"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:21
 msgid "Render individually"
-msgstr ""
+msgstr "Se renderizan de forma individual"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:23
 msgid ""
 "In terms of performance however, each ``VisualInstance`` adds a cost, both "
 "in terms of management, and in terms of rendering. Each mesh (and each "
@@ -61,20 +61,24 @@ msgid ""
 "require an expensive draw call to the graphics API, and often incur "
 "expensive rendering state changes."
 msgstr ""
+"En rendimiento, cada ``VisualInstance`` tiene un coste, tanto de gestión "
+"como de renderizado. Cada malla (y cada superficie de un ``MeshInstance`` se "
+"dibuja como una malla independiente) implica una llamada de dibujo costosa a "
+"la API gráfica y a menudo cambios de estado de renderizado costosos."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:28
 msgid ""
 "If instead we can identify groups of meshes that could be potentially be "
 "rendered together, and merge them ahead of time (either at design time, or "
 "during level load), this can potentially lighten the load on the CPU and "
 "GPU, and increase frame rates."
 msgstr ""
+"Si en cambio se identifican grupos de mallas que podrían dibujarse juntas y "
+"se fusionan con antelación (en diseño o al cargar el nivel), se puede "
+"aligerar la carga de CPU y GPU y aumentar la tasa de fotogramas."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:34
 msgid "The merging trade-off"
-msgstr ""
+msgstr "El compromiso de la fusión"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:36
 msgid ""
 "Lowering draw calls and reducing state changes tends to increase "
 "performance. However, merged meshes are culled as a unit, and therefore if "
@@ -83,23 +87,27 @@ msgid ""
 "recommended that you evaluate performance both before and after merging, in "
 "order to find the best balance in each case."
 msgstr ""
+"Reducir llamadas de dibujo y cambios de estado suele mejorar el rendimiento. "
+"Sin embargo, las mallas fusionadas se descartan por culling como un solo "
+"conjunto: si cualquier parte es visible en el tronco de vista, se asume el "
+"coste de dibujar toda la malla. Por ello conviene medir el rendimiento antes "
+"y después de fusionar para equilibrar cada caso."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:44
 msgid ""
 "Remember that the bottlenecks may be different on different hardware. Be "
 "sure to test on the lowest-end platforms you're targeting for your project, "
 "especially mobile devices and integrated graphics."
 msgstr ""
+"Los cuellos de botella dependen del hardware. Pruebe en las plataformas más "
+"modestas a las que apunte el proyecto, en especial móviles y gráficas "
+"integradas."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:49
 msgid "Requirements"
-msgstr ""
+msgstr "Requisitos"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:51
 msgid "There are some requirements for any group of meshes to be merged."
-msgstr ""
+msgstr "Para fusionar un grupo de mallas deben cumplirse varios requisitos."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:53
 msgid ""
 "The most important requirement is that the source meshes must not move in "
 "relation to each other. They must be either be completely static (non-"
@@ -107,19 +115,23 @@ msgid ""
 "meshes are merged into one, the relative transforms of the source meshes "
 "cannot change, the transforms are baked into the new geometry."
 msgstr ""
+"Lo esencial es que las mallas de origen no se muevan entre sí: deben ser "
+"estáticas o moverse solo como un único bloque. Tras fusionar varias mallas "
+"en una, las transformaciones relativas quedan horneadas en la nueva "
+"geometría y ya no pueden cambiar."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:59
 msgid ""
 "The simplest candidate for merging is static level geometry, such as walls, "
 "floors, tables etc. But groups of meshes that move \"as one\" are also good "
 "candidates. Examples might be a pirate ship, or spacecraft."
 msgstr ""
+"Los candidatos más simples son la geometría estática del nivel (paredes, "
+"suelos, mesas, etc.). También sirven grupos que se mueven «como uno»: un "
+"barco pirata, una nave, etc."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:64
 msgid "Using MergeGroups"
-msgstr ""
+msgstr "Uso de MergeGroups"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:66
 msgid ""
 "After adding a ``MergeGroup`` node into your ``SceneTree``, move all the "
 "VisualInstances you want to be merged so that they are parented by the "
@@ -127,59 +139,58 @@ msgid ""
 "now run the scene, the engine will automatically merge suitable meshes as "
 "the ``MergeGroup`` enters the ``SceneTree``."
 msgstr ""
+"Tras añadir un nodo ``MergeGroup`` al ``SceneTree``, coloque bajo él todos "
+"los VisualInstance que deban fusionarse (hijos o nietos). Por defecto, al "
+"ejecutar la escena el motor fusionará las mallas adecuadas cuando el "
+"``MergeGroup`` entre en el ``SceneTree``."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:74
 msgid ""
 "You can change the transform of the ``MergeGroup`` at runtime, and the whole "
 "group will move as a unit (``MergeGroup`` is derived from :ref:`Spatial "
 "<class_Spatial>`, so can be manipulated in all the regular ways, such as "
 "changing transform or visibility)."
 msgstr ""
+"Puede cambiar la transformación del ``MergeGroup`` en tiempo de ejecución y "
+"todo el grupo se moverá junto (``MergeGroup`` deriva de :ref:`Spatial "
+"<class_Spatial>` y admite las manipulaciones habituales: transformación, "
+"visibilidad, etc.)."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:80
 msgid "Mesh similarity"
-msgstr ""
+msgstr "Similitud de mallas"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:82
 msgid ""
 "It is important to note that not all meshes (or more accurately, mesh "
 "surfaces, because merging takes place at the level of mesh surfaces) can be "
 "merged together. There are strict limitations for the mesh surfaces to match."
 msgstr ""
+"No todas las mallas (más exactamente, las superficies de malla, pues la "
+"fusión es por superficie) pueden fusionarse: las superficies deben coincidir "
+"en varios aspectos."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:86
 msgid "All the following properties must match for merging to take place:"
-msgstr ""
+msgstr "Para poder fusionar, deben coincidir todas las propiedades siguientes:"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:88
 msgid "Material"
-msgstr ""
+msgstr "Material"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:89
 msgid "Shadow casting settings"
-msgstr ""
+msgstr "Configuración de sombras proyectadas"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:90
 msgid "Visibility"
-msgstr ""
+msgstr "Visibilidad"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:91
 msgid "Layer mask"
-msgstr ""
+msgstr "Máscara de capas"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:92
 msgid "Portal settings"
-msgstr ""
+msgstr "Configuración de portales"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:93
 msgid "Cull margin"
-msgstr ""
+msgstr "Margen de culling"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:94
 msgid "Lightmap settings"
-msgstr ""
+msgstr "Configuración de mapas de iluminación"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:96
 msgid ""
 "Usually this means only multiple instances of the same mesh will be merged "
 "(such as a group of walls), but similar variations of mesh (e.g. different "
@@ -187,80 +198,82 @@ msgid ""
 "(using e.g. a \"wood\" material in several different meshes), these can "
 "often be merged."
 msgstr ""
+"Suele implicar que solo se fusionan varias instancias de la misma malla (p. "
+"ej. un grupo de paredes), aunque a veces encajan variaciones parecidas "
+"(mesas de distinto tamaño). Si se reutiliza el mismo material (p. ej. "
+"«madera») en varias mallas, también suelen poder fusionarse."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:102
 msgid "Exceptions"
-msgstr ""
+msgstr "Excepciones"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:104
 msgid ""
 "When you place a hierarchy of nodes underneath a ``MergeGroup``, such as a "
 "pirate ship, there may be exceptions - meshes that you *do not* want merged. "
 "This may be because, for instance, you may want them to move independently "
 "of the ``MergeGroup``. An example might be a steering wheel, or sail."
 msgstr ""
+"Bajo un ``MergeGroup`` (p. ej. un barco pirata) puede haber excepciones: "
+"mallas que *no* deben fusionarse porque deben moverse por separado del "
+"``MergeGroup``, como un timón o una vela."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:109
 msgid ""
 "Godot allows you fine control over exactly which nodes should be considered "
 "for merging, via the ``merging_mode`` property which is present in the "
 "inspector for every ``Spatial``, inside the ``Misc`` tab."
 msgstr ""
+"Godot permite decidir con precisión qué nodos entran en la fusión mediante "
+"la propiedad ``merging_mode`` en el inspector de cada ``Spatial``, pestaña "
+"«Misc»."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:113
 msgid "Merging modes:"
-msgstr ""
+msgstr "Modos de fusión:"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:115
 msgid ""
 "``Inherit`` - Inherit the setting from the parent. The default for the scene "
 "root node is ``On``."
 msgstr ""
+"``Inherit``: hereda la opción del padre. En la raíz de la escena el valor "
+"predeterminado es ``On``."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:116
 msgid ""
 "``On`` - Change the mode of the node (and any inheriting children) to allow "
 "merging."
-msgstr ""
+msgstr "``On``: el nodo (y los hijos que hereden) permiten la fusión."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:117
 msgid ""
 "``Off`` - Change the mode of the node (and any inheriting children) to "
 "disallow merging."
-msgstr ""
+msgstr "``Off``: el nodo (y los hijos que hereden) excluyen la fusión."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:119
 msgid ""
 "This means that if you, e.g. set the mode of a steering wheel to ``Off``, it "
 "will not be considered for merging, and neither will any children or "
 "grandchildren of the steering wheel (unless one of them explicitly "
 "reactivates merging with an ``On`` ``merge_mode``)."
 msgstr ""
+"Así, si el timón está en ``Off``, no se fusionará ni tampoco sus hijos o "
+"nietos (salvo que alguno reactive la fusión con ``On`` en ``merge_mode``)."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:126
 msgid "Ways to use MergeGroups"
-msgstr ""
+msgstr "Formas de usar MergeGroups"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:128
 msgid "There are three ways to use MergeGroups:"
-msgstr ""
+msgstr "Hay tres formas de usar MergeGroups:"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:131
 msgid "AutoMerge"
-msgstr ""
+msgstr "AutoMerge"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:133
 msgid ""
 "The ``MergeGroup`` will attempt to merge any descendent merges as it enters "
 "the ``SceneTree``. This is the simplest method, and the best introduction to "
 "merging."
 msgstr ""
+"El ``MergeGroup`` intentará fusionar los descendientes al entrar en el "
+"``SceneTree``. Es el método más simple y un buen punto de partida."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:138
 msgid "Baking in the Editor"
-msgstr ""
+msgstr "Horneado en el editor"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:140
 msgid ""
 "When the ``MergeGroup`` is selected in the editor, a new ``bake`` button "
 "should appear in the toolbar. This allows you to bake the entire merged "
@@ -269,54 +282,53 @@ msgid ""
 "sensible composite objects which are later used to compose a game level "
 "(this general approach is often known as \"kitbashing\")."
 msgstr ""
+"Con el ``MergeGroup`` seleccionado aparece un botón ``bake`` en la barra. "
+"Permite exportar la escena fusionada a archivo (.tscn o .scn) en *tiempo de "
+"diseño* en lugar de en *ejecución*, útil para componer objetos reutilizables "
+"en el nivel (enfoque conocido como «kitbashing»)."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:147
 msgid ""
 "Additionally, baking in advance offers a great way to preview what will "
 "happen when merging at runtime. It allows you to open the merged scene, and "
 "see which meshes were successfully merged, and which were problematic."
 msgstr ""
+"Además, hornear antes permite previsualizar la fusión en tiempo de "
+"ejecución: abrir la escena resultante y ver qué mallas se fusionaron y "
+"cuáles dieron problemas."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:155
 msgid "Pros"
-msgstr ""
+msgstr "Ventajas"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:157
 msgid "Allows you easily see the results of merging"
-msgstr ""
+msgstr "Permite ver con claridad el resultado de la fusión"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:158
 msgid "Allows you to further build levels using these merged scenes"
 msgstr ""
+"Permite seguir construyendo niveles a partir de esas escenas fusionadas"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:159
 msgid "No time is taken by the merging process at runtime"
-msgstr ""
+msgstr "En ejecución no se pierde tiempo en fusionar"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:162
 msgid "Cons"
-msgstr ""
+msgstr "Inconvenientes"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:164
 msgid ""
 "Merged scenes typically require substantially more storage than the original "
 "meshes"
 msgstr ""
+"Las escenas fusionadas suelen ocupar mucho más almacenamiento que las mallas "
+"originales"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:165
 msgid "The size of your exported game will likely increase"
-msgstr ""
+msgstr "El tamaño del juego exportado probablemente aumentará"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:166
 msgid "Larger merged scenes may take longer to load"
-msgstr ""
+msgstr "Las escenas fusionadas grandes pueden tardar más en cargar"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:167
 msgid ""
 "Larger merged scenes may take up more RAM at runtime, especially on the GPU"
-msgstr ""
+msgstr "Pueden usar más RAM en ejecución, en especial en la GPU"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:169
 msgid ""
 "If you merge, e.g. 10 boxes, the merged scene will have to store 10 times as "
 "much geometry data, as the polygons are duplicated. More storage means your "
@@ -324,46 +336,52 @@ msgid ""
 "more RAM at runtime. For this reason, baking in advance tends to be more "
 "practical with low poly meshes and art styles."
 msgstr ""
+"Fusionar, p. ej., 10 cajas multiplica por diez los datos geométricos "
+"(polígonos duplicados). Más almacenamiento implica juego más pesado, cargas "
+"más lentas y más RAM. Por eso el horneado anticipado encaja mejor con mallas "
+"de pocos polígonos y estilos acordes."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:176
 msgid ""
 "Due to the increased storage requirements, it is recommended that, wherever "
-"possible, you bake scenes in binary format (``.scn``) rather than text (``."
-"tscn``). This is because binary scenes are much more compact in terms of "
+"possible, you bake scenes in binary format (``.scn``) rather than text "
+"(``.tscn``). This is because binary scenes are much more compact in terms of "
 "storage, while also being faster to load and save."
 msgstr ""
+"Dado el mayor uso de disco, conviene hornear en binario (``.scn``) en lugar "
+"de texto (``.tscn``): ocupa menos y carga y guarda más rápido."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:182
 msgid "Manually at runtime"
-msgstr ""
+msgstr "Manualmente en tiempo de ejecución"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:184
 msgid ""
 "If the ``automerge`` property of a ``MergeGroup`` is disabled, then the node "
 "will do nothing at runtime until you call its ``merge_meshes()`` function. "
 "Triggering merging manually in this way has two major use cases:"
 msgstr ""
+"Si ``automerge`` del ``MergeGroup`` está desactivado, no hará nada hasta "
+"llamar a ``merge_meshes()``. Los dos casos de uso principales son:"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:188
 msgid ""
 "Procedural levels. If you place objects (e.g. trees, boxes) at runtime using "
 "script, rather than placing them at design time, then you want a way to "
 "*delay* merging until after your placement is complete. Manually calling "
 "``merge_meshes()`` allows this."
 msgstr ""
+"Niveles procedurales: si coloca objetos (árboles, cajas, etc.) por script en "
+"ejecución, conviene *retrasar* la fusión hasta terminar la colocación; "
+"``merge_meshes()`` lo permite."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:192
 msgid ""
 "Merging parameters. These can be set via the ``MergeGroup::set_param()`` and "
 "``MergeGroup::set_param_enabled()`` functions, prior to calling "
 "``merge_meshes()``."
 msgstr ""
+"Parámetros de fusión: se configuran con ``MergeGroup::set_param()`` y "
+"``MergeGroup::set_param_enabled()`` antes de ``merge_meshes()``."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:197
 msgid "Merging parameters"
-msgstr ""
+msgstr "Parámetros de fusión"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:199
 msgid ""
 "Although the default operation of the ``MergeGroup`` works well in many "
 "circumstances, there are a number of parameters which can be altered prior "
@@ -373,27 +391,33 @@ msgid ""
 "you to modify parameters. These are described in detail in the documentation "
 "for ``MergeGroup``."
 msgstr ""
+"El comportamiento por defecto del ``MergeGroup`` suele bastar, pero hay "
+"parámetros avanzados antes de fusionar. Se pueden fijar con "
+"``MergeGroup::set_param()``; lo más cómodo es el método ``bake``, que abre "
+"un diálogo. El detalle está en la documentación de ``MergeGroup``."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:208
 msgid "Merging by locality - grouping and splitting"
-msgstr ""
+msgstr "Fusión por proximidad: agrupación y división"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:210
 msgid ""
 "When merging large numbers of meshes across a large map, sometimes the "
 "merging goes too far, and results in a huge mesh that is too difficult to "
 "cull (as part is always in the view frustum)."
 msgstr ""
+"Al fusionar muchas mallas en un mapa grande, a veces la fusión es excesiva y "
+"produce una malla enorme difícil de descartar por culling (una parte siempre "
+"entra en el tronco de vista)."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:214
 msgid ""
 "For example if you merge every tree in a forest, regardless of your "
 "viewpoint, the whole forest will be rendered. Although rendering each tree "
 "individually would be inefficient, rendering the whole forest in all cases "
 "is also inefficient, but in a different way."
 msgstr ""
+"Si se fusionan todos los árboles de un bosque, desde cualquier punto de "
+"vista se dibuja el bosque entero. Dibujar árbol por árbol es caro; dibujar "
+"todo el bosque siempre también lo es, de otro modo."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:219
 msgid ""
 "You may think instead to create several ``MergeGroups`` spread across the "
 "forest, and only merge the trees in the local area. This would create an "
@@ -401,25 +425,27 @@ msgid ""
 "culling to take effect. The downside is that this kind of thing could be "
 "extremely labour intensive in terms of scene design."
 msgstr ""
+"Una alternativa son varios ``MergeGroup`` repartidos por el bosque que solo "
+"fusionen el entorno cercano: equilibrio entre menos draw calls y culling a "
+"mayor escala, a costa de mucho trabajo de diseño de escena."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:225
 msgid ""
 "For this reason, ``MergeGroup`` has built in functionality for helping deal "
 "with this problem automatically."
 msgstr ""
+"Por eso ``MergeGroup`` incluye ayudas para abordar esto de forma automática."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:229
 msgid ""
 "Grouping and splitting is considered advanced, so is only available via the "
 "manual method (setting parameters and calling ``merge_meshes()`` "
 "explicitly), or via the bake method."
 msgstr ""
+"La agrupación y división es avanzada: solo está disponible de forma manual "
+"(parámetros y ``merge_meshes()``) o mediante el horneado."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:234
 msgid "Grouping"
-msgstr ""
+msgstr "Agrupación"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:236
 msgid ""
 "One of the simplest ways to get the advantages of merging without the "
 "disadvantages of loss of culling resolution is grouping. The ``group_size`` "
@@ -427,25 +453,28 @@ msgid ""
 "merged. But if you set ``group_size`` to e.g. 2, then only the closest pairs "
 "of meshes will be merged."
 msgstr ""
+"Una forma sencilla de ganar fusión sin perder tanto culling es la "
+"agrupación. ``group_size`` vale 0 por defecto (fusionar todo lo posible). "
+"Con valor 2, por ejemplo, solo se fusionan parejas de mallas cercanas."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:242
 msgid ""
 "If you have 10 trees, it will try to merge 5 pairs of trees, with each pair "
 "being as close together as possible (so that they can be culled "
 "efficiently). This same principle works even in a forest of 1,000 trees."
 msgstr ""
+"Con 10 árboles intentará 5 parejas lo más próximas posible para un culling "
+"eficiente; el mismo criterio escala a miles de árboles."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:247
 msgid "Splitting"
-msgstr ""
+msgstr "División"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:249
 msgid ""
 "The alternative approach to grouping is splitting. Splitting takes place as "
 "a post-step, *after* all the meshes have been merged."
 msgstr ""
+"La alternativa a agrupar es dividir: ocurre *después* de fusionar todas las "
+"mallas."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:252
 msgid ""
 "Following our forest example, if we assume our 1,000 tree forest has been "
 "merged into 1 huge mesh, splitting allows us to specify a 3D grid (with a "
@@ -453,39 +482,45 @@ msgid ""
 "``MergeGroup`` will attempt to split the large mesh into smaller ones more "
 "suitable for culling."
 msgstr ""
+"Si el bosque de 1.000 árboles quedó en una sola malla enorme, la división "
+"permite definir una rejilla 3D (divisiones horizontales y verticales) para "
+"partir la malla en trozos más manejables para el culling."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:257
 msgid ""
 "For example, with 5 horizontal splits and 1 vertical split we should get 25 "
 "final meshes (5 x 5 x 1) which should give us enough resolution for some "
 "decent culling for our forest."
 msgstr ""
+"Por ejemplo, 5 divisiones horizontales y 1 vertical dan 25 mallas finales "
+"(5×5×1), suficientes para un culling razonable del bosque."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:262
 msgid ""
 "The reason for allowing separate horizontal and vertical splits is that many "
 "games are based on flat ground, where horizontal splits may be more "
 "important than vertical. Increasing vertical splits may be counter-"
 "productive."
 msgstr ""
+"Las divisiones horizontal y vertical son independientes porque muchos juegos "
+"usan terreno plano: suele importar más el corte horizontal; subir demasiado "
+"el vertical puede empeorar el resultado."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:266
 msgid ""
 "Splitting can make a lot of sense if you are building a world with voxels."
-msgstr ""
+msgstr "La división encaja bien en mundos basados en vóxeles."
 
-#: ../../docs/tutorials/3d/merge_groups.rst:269
 msgid "Other functionality"
-msgstr ""
+msgstr "Otras funciones"
 
-#: ../../docs/tutorials/3d/merge_groups.rst:271
 msgid ""
 "Also via the ``MergeGroup`` parameters, ``CSG`` nodes (e.g. :ref:`CSGBox "
 "<class_CSGBox>`) and :ref:`GridMap <class_GridMap>` nodes can optionally be "
 "converted to a regular :ref:`MeshInstance <class_MeshInstance>`. This allows "
 "them to be merged like any other mesh."
 msgstr ""
+"Mediante parámetros del ``MergeGroup``, los nodos ``CSG`` (p. "
+"ej. :ref:`CSGBox <class_CSGBox>`) y :ref:`GridMap <class_GridMap>` pueden "
+"convertirse opcionalmente en :ref:`MeshInstance <class_MeshInstance>` "
+"normales para fusionarlos como cualquier otra malla."
 
-#: ../../docs/<rst_epilog>:0
 msgid "Translation status"
-msgstr ""
+msgstr "Estado de la traducción"

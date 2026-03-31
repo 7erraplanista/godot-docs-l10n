@@ -2,20 +2,20 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 23:38-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "Exporting packs, patches, and mods"
 msgstr "Exportando paquetes, parches y mods"
@@ -78,7 +78,7 @@ msgid "offer mod support"
 msgstr "ofrecer soporte para mods"
 
 msgid "no source code disclosure needed for mods"
-msgstr "No es necesario revelar el código fuente para los mods"
+msgstr "no es necesario revelar el código fuente para los mods"
 
 msgid "more modular project structure"
 msgstr "estructura del proyecto más modular"
@@ -121,7 +121,7 @@ msgid "music"
 msgstr "música"
 
 msgid "any other asset suitable for import into the game"
-msgstr "Cualquier otro recurso adecuado para importar en el juego"
+msgstr "cualquier otro recurso adecuado para importar en el juego"
 
 msgid ""
 "The PCK files can even be an entirely different Godot project, which the "
@@ -228,8 +228,8 @@ msgstr ""
 "puede fijar el contenido de un PCK cargado previamente."
 
 msgid ""
-"To opt out of this behavior, pass ``false`` as the second argument to :ref:"
-"`ProjectSettings.load_resource_pack() "
+"To opt out of this behavior, pass ``false`` as the second argument "
+"to :ref:`ProjectSettings.load_resource_pack() "
 "<class_ProjectSettings_method_load_resource_pack>`."
 msgstr ""
 "Para no utilizar este comportamiento, pasa ``false`` como segundo argumento "

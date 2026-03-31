@@ -2,20 +2,20 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 23:42-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "GPU optimization"
 msgstr "Optimización de GPU"
@@ -169,8 +169,8 @@ msgstr ""
 "especialmente para un gran número de objetos distantes o de baja resolución."
 
 msgid ""
-"For more information on 3D specific optimizations, see :ref:"
-"`doc_optimizing_3d_performance`."
+"For more information on 3D specific optimizations, "
+"see :ref:`doc_optimizing_3d_performance`."
 msgstr ""
 "Para obtener más información sobre optimizaciones específicas de 3D, "
 "consulte :ref:`doc_optimizing_3d_performance`."
@@ -186,11 +186,11 @@ msgid ""
 "as possible. Godot's priorities are:"
 msgstr ""
 "El renderizador Godot es un poco diferente a lo que existe. Está diseñado "
-"para minimizar los cambios de estado de la GPU tanto como sea posible. :ref:"
-"`SpatialMaterial <class_SpatialMaterial>` hace un buen trabajo al reutilizar "
-"materiales que necesitan sombreadores similares. Si se utilizan sombreadores "
-"personalizados, asegúrese de reutilizarlos tanto como sea posible. Las "
-"prioridades de Godot son:"
+"para minimizar los cambios de estado de la GPU tanto como sea "
+"posible. :ref:`SpatialMaterial <class_SpatialMaterial>` hace un buen trabajo "
+"al reutilizar materiales que necesitan sombreadores similares. Si se "
+"utilizan sombreadores personalizados, asegúrese de reutilizarlos tanto como "
+"sea posible. Las prioridades de Godot son:"
 
 msgid ""
 "**Reusing Materials:** The fewer different materials in the scene, the "
@@ -204,7 +204,6 @@ msgstr ""
 "En el peor de los casos, use atlas para disminuir la cantidad de cambios de "
 "textura."
 
-#, fuzzy
 msgid ""
 "**Reusing Shaders:** If materials can't be reused, at least try to reuse "
 "shaders. Note: shaders are automatically reused between SpatialMaterials "

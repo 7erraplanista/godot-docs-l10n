@@ -2,20 +2,20 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 22:22-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "Submitting to the Asset Library"
 msgstr "Presentando a la Biblioteca de Activos"
@@ -74,8 +74,8 @@ msgstr ""
 
 msgid ""
 "The asset must have a proper **.gitignore** file. It's important to keep "
-"redundant data out of the repository. `Here's a template. <https://raw."
-"githubusercontent.com/aaronfranke/gitignore/godot/Godot.gitignore>`_"
+"redundant data out of the repository. `Here's a template. <https://"
+"raw.githubusercontent.com/aaronfranke/gitignore/godot/Godot.gitignore>`_"
 msgstr ""
 "El activo debe tener un archivo **.gitignore** adecuado. Es importante "
 "mantener datos redundantes fuera del repositorio. `Aquí tienes una "
@@ -153,8 +153,8 @@ msgid ""
 msgstr ""
 "Asegúrate de que tu código cumpla con las guías de estilo oficiales. Tener "
 "un estilo consistente ayuda a que otras personas puedan leer tu código, y "
-"también facilita que otras personas contribuyan a tu recurso. Consulta la :"
-"ref:`doc_gdscript_styleguide` o la :ref:`doc_c_sharp_styleguide`."
+"también facilita que otras personas contribuyan a tu recurso. Consulta "
+"la :ref:`doc_gdscript_styleguide` o la :ref:`doc_c_sharp_styleguide`."
 
 msgid ""
 "If you have screenshots in your repo, place them in their own subfolder and "

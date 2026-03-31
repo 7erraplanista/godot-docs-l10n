@@ -2,20 +2,20 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-31 00:01-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "Using VisualShaders"
 msgstr "Usando VisualShaders"
@@ -44,11 +44,11 @@ msgstr ""
 "podría ser necesario para efectos específicos."
 
 msgid ""
-"If you are not familiar with shaders, start by reading :ref:"
-"`doc_introduction_to_shaders`."
+"If you are not familiar with shaders, start by "
+"reading :ref:`doc_introduction_to_shaders`."
 msgstr ""
-"Si no estás familiarizado con los shaders, comienza leyendo :ref:"
-"`doc_introduction_to_shaders`."
+"Si no estás familiarizado con los shaders, comienza "
+"leyendo :ref:`doc_introduction_to_shaders`."
 
 msgid "Creating a VisualShader"
 msgstr "Creando un VisualShader"
@@ -58,9 +58,9 @@ msgid ""
 "using VisualShaders, create a new ``ShaderMaterial`` in an object of your "
 "choice."
 msgstr ""
-"Los VisualShaders pueden ser creados en cualquier :ref:"
-"`class_ShaderMaterial`. Para empezar a usar VisualShaders, crea un nuevo "
-"``ShaderMaterial`` en un objeto de tu elección."
+"Los VisualShaders pueden ser creados en "
+"cualquier :ref:`class_ShaderMaterial`. Para empezar a usar VisualShaders, "
+"crea un nuevo ``ShaderMaterial`` en un objeto de tu elección."
 
 msgid ""
 "Then assign a :ref:`class_VisualShader` resource to the ``Shader`` property."

@@ -2,20 +2,20 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 23:09-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "Using the MeshDataTool"
 msgstr "Usando MeshDataTool"
@@ -47,13 +47,12 @@ msgstr ""
 "ArrayMesh."
 
 msgid ""
-"MeshDataTool can only be used on Meshes that use the PrimitiveType ``Mesh."
-"PRIMITIVE_TRIANGLES``."
+"MeshDataTool can only be used on Meshes that use the PrimitiveType "
+"``Mesh.PRIMITIVE_TRIANGLES``."
 msgstr ""
 "El MeshDataTool solo puede ser utilizado en Mallas que utilicen el tipo de "
 "primitiva ``Mesh.PRIMITIVE_TRIANGLES``."
 
-#, fuzzy
 msgid ""
 "We initialize the MeshDataTool from an ArrayMesh by calling "
 "``create_from_surface()``. If there is already data initialized in the "
@@ -133,8 +132,8 @@ msgid ""
 msgstr ""
 "Estas modificaciones no se realizan directamente en el ArrayMesh. Si estás "
 "actualizando dinámicamente un ArrayMesh existente, primero elimina la "
-"superficie existente antes de agregar una nueva utilizando :ref:"
-"`commit_to_surface()<class_meshdatatool_method_commit_to_surface>`:"
+"superficie existente antes de agregar una nueva "
+"utilizando :ref:`commit_to_surface()<class_meshdatatool_method_commit_to_surface>`:"
 
 msgid ""
 "Below is a complete example that turns a spherical mesh called ``mesh`` into "

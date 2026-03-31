@@ -2,20 +2,20 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 22:21-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "Bisecting regressions"
 msgstr "Búsqueda de regresiones mediante bisección"
@@ -28,8 +28,8 @@ msgid ""
 "which commit caused the regression. Your effort will be widely appreciated :)"
 msgstr ""
 "La bisección es una forma de encontrar regresiones en el software. Después "
-"de reportar un error en el `repositorio de Godot en GitHub <https://github."
-"com/godotengine/godot>`__, es posible que un colaborador te pida "
+"de reportar un error en el `repositorio de Godot en GitHub <https://"
+"github.com/godotengine/godot>`__, es posible que un colaborador te pida "
 "*biseccionar* el problema. La bisección permite a los colaboradores "
 "solucionar los errores más rápido, ya que pueden conocer de antemano qué "
 "commit causó la regresión. ¡Tu esfuerzo será muy apreciado! :)"
@@ -250,8 +250,8 @@ msgstr ""
 "resolver el problema. ¡Gracias de nuevo por contribuir a Godot! :)"
 
 msgid ""
-"You can read the full documentation on ``git bisect`` `here <https://git-scm."
-"com/docs/git-bisect>`__."
+"You can read the full documentation on ``git bisect`` `here <https://git-"
+"scm.com/docs/git-bisect>`__."
 msgstr ""
 "Puedes leer la documentación completa sobre ``git bisect`` `aquí <https://"
 "git-scm.com/docs/git-bisect>`__."

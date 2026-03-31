@@ -2,20 +2,20 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 23:23-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "Exporting for dedicated servers"
 msgstr "Exportando para servidores dedicados"
@@ -32,15 +32,14 @@ msgstr ""
 msgid "Platform support"
 msgstr "Plataformas soportadas"
 
-#, fuzzy
 msgid ""
-"**Linux:** `Download an official Linux server binary <https://godotengine."
-"org/download/3.x/server>`__. To compile a server binary from source, follow "
-"instructions in :ref:`doc_compiling_for_x11`."
+"**Linux:** `Download an official Linux server binary <https://"
+"godotengine.org/download/3.x/server>`__. To compile a server binary from "
+"source, follow instructions in :ref:`doc_compiling_for_x11`."
 msgstr ""
-"**Linux:** `Descarga un binario oficial de Linux server <https://godotengine."
-"org/download/server>`__. Para compilar un servidor binario desde fuentes, "
-"sigue las instrucciones en :ref:`doc_compiling_for_x11`."
+"**Linux:** `Descargue un binario oficial de servidor para Linux <https://"
+"godotengine.org/download/3.x/server>`__. Para compilar el binario del "
+"servidor desde el código fuente, siga :ref:`doc_compiling_for_x11`."
 
 msgid ""
 "**macOS:** :ref:`Compile a server binary from source for macOS "
@@ -71,12 +70,11 @@ msgstr ""
 msgid "\"Headless\" versus \"server\" binaries"
 msgstr "Binarios \"headless\" versus \"server\""
 
-#, fuzzy
 msgid ""
 "The `server download page <https://godotengine.org/download/3.x/server>`__ "
 "offers two kinds of binaries with several differences."
 msgstr ""
-"La `página de descarga de server <https://godotengine.org/download/"
+"La `página de descarga de servidores <https://godotengine.org/download/3.x/"
 "server>`__ ofrece dos tipos de binarios con varias diferencias."
 
 msgid ""

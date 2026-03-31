@@ -2,20 +2,20 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 23:50-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "Evaluating expressions"
 msgstr "Evaluando expresiones"
@@ -38,8 +38,8 @@ msgstr "Una llamada a un método integrado como ``deg2rad(90)``."
 
 msgid ""
 "A method call on an user-provided script like ``update_health()``, if "
-"``base_instance`` is set to a value other than ``null`` when calling :ref:"
-"`Expression.execute() <class_Expression_method_execute>`."
+"``base_instance`` is set to a value other than ``null`` when "
+"calling :ref:`Expression.execute() <class_Expression_method_execute>`."
 msgstr ""
 "Una llamada a un método en un script proporcionado por el usuario, como "
 "``update_health()``, si ``base_instance`` se establece con un valor distinto "
@@ -107,9 +107,9 @@ msgid ""
 "Use parentheses to override the order of operations if needed."
 msgstr ""
 "Los espacios alrededor de los operadores son opcionales. Además, ten en "
-"cuenta que se aplica el `orden habitual de las operaciones <https://en."
-"wikipedia.org/wiki/Order_of_operations>`__. Utiliza paréntesis para anular "
-"el orden de las operaciones si es necesario."
+"cuenta que se aplica el `orden habitual de las operaciones <https://"
+"en.wikipedia.org/wiki/Order_of_operations>`__. Utiliza paréntesis para "
+"anular el orden de las operaciones si es necesario."
 
 msgid ""
 "All the Variant types supported in Godot can be used: integers, floating-"

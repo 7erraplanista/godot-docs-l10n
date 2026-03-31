@@ -2,23 +2,23 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 23:01-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "2D movement overview"
-msgstr "Movimiento en 2D"
+msgstr "Visión general del movimiento en 2D"
 
 msgid "Introduction"
 msgstr "Introducción"
@@ -113,8 +113,8 @@ msgstr ""
 
 msgid ""
 "If the code above does nothing when you press the keys, double-check that "
-"you've set up input actions correctly as described in the :ref:"
-"`doc_2d_movement_setup` part of this tutorial."
+"you've set up input actions correctly as described in "
+"the :ref:`doc_2d_movement_setup` part of this tutorial."
 msgstr ""
 "Si el código anterior no hace nada cuando presionas las teclas, vuelve a "
 "revisar que has configurado las acciones de entrada correctamente como se "
@@ -232,8 +232,8 @@ msgid ""
 "You can download this sample project here: :download:`2D_movement_demo.zip "
 "<files/2D_movement_demo.zip>`"
 msgstr ""
-"Puedes descargar este proyecto de ejemplo aquí: :download:`2D_movement_demo."
-"zip <files/2D_movement_demo.zip>`"
+"Puedes descargar este proyecto de ejemplo "
+"aquí: :download:`2D_movement_demo.zip <files/2D_movement_demo.zip>`"
 
 msgid "Translation status"
 msgstr "Estado de traducción"

@@ -2,20 +2,20 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 22:56-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "CLion"
 msgstr "CLion"
@@ -33,15 +33,16 @@ msgstr "Importando el proyecto"
 msgid ""
 "CLion requires a ``CMakeLists.txt`` file as a project file, which is "
 "problematic for Godot because it uses the SCons buildsystem instead of "
-"CMake. However, there is a ``CMakeLists.txt`` configuration for :ref:"
-"`Android Studio <doc_configuring_an_ide_android_studio>` which can also be "
-"used by CLion."
+"CMake. However, there is a ``CMakeLists.txt`` configuration "
+"for :ref:`Android Studio <doc_configuring_an_ide_android_studio>` which can "
+"also be used by CLion."
 msgstr ""
 "CLion requiere un archivo ``CMakeLists.txt`` como archivo de proyecto, lo "
 "cual es problemático para Godot porque utiliza el sistema de construcción "
-"SCons en lugar de CMake. Sin embargo, hay una configuración de ``CMakeLists."
-"txt`` para :ref:`Android Studio <doc_configuring_an_ide_android_studio>` que "
-"también se puede utilizar en CLion."
+"SCons en lugar de CMake. Sin embargo, hay una configuración de "
+"``CMakeLists.txt`` para :ref:`Android Studio "
+"<doc_configuring_an_ide_android_studio>` que también se puede utilizar en "
+"CLion."
 
 msgid ""
 "From the CLion's welcome window choose the option to import an existing "

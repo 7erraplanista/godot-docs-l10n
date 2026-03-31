@@ -2,20 +2,20 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 23:48-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "Making main screen plugins"
 msgstr "Creando plugins para pantalla principal"
@@ -114,8 +114,8 @@ msgstr ""
 "señales, consulte el artículo :ref:`doc_signals`."
 
 msgid ""
-"We are done with the main screen panel. Save the scene as ``main_panel."
-"tscn``."
+"We are done with the main screen panel. Save the scene as "
+"``main_panel.tscn``."
 msgstr ""
 "Hemos terminado con el panel de la pantalla principal. Guarde la escena como "
 "``main_panel.tscn``."
@@ -209,17 +209,15 @@ msgstr ""
 "en él, accederá a su nuevo complemento de la pantalla principal y el botón "
 "del medio imprimirá el texto."
 
-#, fuzzy
 msgid ""
 "If you would like to try a finished version of this plugin, check out the "
-"plugin demos here: https://github.com/godotengine/godot-demo-projects/"
-"tree/3.5/plugins"
+"plugin demos here: https://github.com/godotengine/godot-demo-projects/tree/"
+"3.5/plugins"
 msgstr ""
 "Si quieres probar la versión terminada de este plugin, revisa las demos de "
-"plugins aquí: https://github.com/godotengine/godot-demo-projects/tree/master/"
+"plugins aquí: https://github.com/godotengine/godot-demo-projects/tree/3.5/"
 "plugins"
 
-#, fuzzy
 msgid ""
 "If you would like to see a more complete example of what main screen plugins "
 "are capable of, check out the 2.5D demo projects here: https://github.com/"
@@ -228,7 +226,7 @@ msgstr ""
 "Si desea ver un ejemplo más completo de lo que son capaces de hacer los "
 "complementos de la pantalla principal, consulte los proyectos de "
 "demostración 2.5D aquí: https://github.com/godotengine/godot-demo-projects/"
-"tree/master/misc/2.5d"
+"tree/3.5/misc/2.5d"
 
 msgid "Translation status"
 msgstr "Estado de traducción"

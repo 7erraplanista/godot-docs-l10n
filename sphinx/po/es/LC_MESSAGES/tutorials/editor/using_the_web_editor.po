@@ -2,20 +2,20 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 23:23-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "Using the Web editor"
 msgstr "Usando el editor web"
@@ -78,9 +78,9 @@ msgstr ""
 "hardware viejo o de baja calidad."
 
 msgid ""
-"If you use Linux, due to `poor Firefox WebGL performance <https://bugzilla."
-"mozilla.org/show_bug.cgi?id=1010527>`__, it's recommended to use a Chromium-"
-"based browser instead of Firefox."
+"If you use Linux, due to `poor Firefox WebGL performance <https://"
+"bugzilla.mozilla.org/show_bug.cgi?id=1010527>`__, it's recommended to use a "
+"Chromium-based browser instead of Firefox."
 msgstr ""
 "Si usas Linuz, se recomienda usar un navegador basado en Chromium, a causa "
 "de `rendimiento pobre de Firefox WebGL <https://bugzilla.mozilla.org/"
@@ -260,7 +260,7 @@ msgstr ""
 "Puede descargar los archivos del proyecto como un archivo ZIP utilizando "
 "**Proyecto> Herramientas> Descargar fuente del proyecto**. Esto se puede "
 "usar para exportar el proyecto usando un `editor nativo de Godot <https://"
-"godotengine.org/download>` __, ya que aún no tiene soporte la exportación "
+"godotengine.org/download>`__, ya que aún no tiene soporte la exportación "
 "desde el editor web."
 
 msgid ""
@@ -270,7 +270,7 @@ msgid ""
 "isn't implemented yet."
 msgstr ""
 "En el futuro, puede ser posible utilizar la `HTML5 FileSystem API <https://"
-"developer.mozilla.org/en-US/docs/Web/API/FileSystem>` __ para almacenar los "
+"developer.mozilla.org/en-US/docs/Web/API/FileSystem>`__ para almacenar los "
 "archivos del proyecto en el sistema de archivos del usuario como el editor "
 "nativo haría. Sin embargo, esto aún no se ha implementado."
 

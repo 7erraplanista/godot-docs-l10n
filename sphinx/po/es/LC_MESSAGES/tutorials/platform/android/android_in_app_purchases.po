@@ -3,7 +3,6 @@
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
@@ -32,15 +31,14 @@ msgstr ""
 "billing>`__ en lugar de la implementación AIDL de IAP que ahora está en "
 "desuso."
 
-#, fuzzy
 msgid ""
 "If you learn better by looking at an example, you can find the demo project "
 "`here <https://github.com/godotengine/godot-demo-projects/tree/3.5/mobile/"
 "android_iap>`__."
 msgstr ""
 "Si aprende mejor mirando un ejemplo, puede encontrar el proyecto de "
-"demostración `aquí <https://github.com/godotengine/godot-demo-projects/tree/"
-"master/mobile/android_iap>`__."
+"demostración `aquí <https://github.com/godotengine/godot-demo-projects/"
+"tree/3.5/mobile/android_iap>`__."
 
 msgid "Migrating from Godot 3.2.1 and lower (GodotPaymentsV3)"
 msgstr "Migración desde Godot 3.2.1 y versiones anteriores (GodotPaymentsV3)"

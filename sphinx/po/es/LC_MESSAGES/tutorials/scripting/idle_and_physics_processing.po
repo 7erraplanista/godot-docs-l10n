@@ -2,23 +2,23 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 23:50-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "Idle and Physics Processing"
-msgstr "**Procesamiento en Reposo y Físico**"
+msgstr "Procesamiento en Reposo y Física"
 
 msgid ""
 "Games run in a loop. Each frame, you need to update the state of your game "
@@ -30,10 +30,10 @@ msgid ""
 msgstr ""
 "Los juegos se ejecutan en un bucle. En cada cuadro, es necesario actualizar "
 "el estado del mundo del juego antes de dibujarlo en pantalla. Godot "
-"proporciona dos métodos virtuales en la clase Node para hacerlo: :ref:`Node."
-"_process() <class_Node_method__process>` y :ref:`Node._physics_process() "
-"<class_Node_method__physics_process>`. Si defines uno o ambos en un script, "
-"el motor los llamará automáticamente."
+"proporciona dos métodos virtuales en la clase Node para "
+"hacerlo: :ref:`Node._process() <class_Node_method__process>` "
+"y :ref:`Node._physics_process() <class_Node_method__physics_process>`. Si "
+"defines uno o ambos en un script, el motor los llamará automáticamente."
 
 msgid "There are two types of processing available to you:"
 msgstr "Existen dos tipos de procesamiento disponibles para usted:"

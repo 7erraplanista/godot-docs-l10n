@@ -2,20 +2,20 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 23:51-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "Nodes and terminology"
 msgstr "Nodos y terminología"
@@ -235,8 +235,8 @@ msgstr ""
 "escribiendo a un *Puerto de Datos* (Data Port)."
 
 msgid ""
-"If instead reading this value is desired, drag the node again but hold :kbd:"
-"`Ctrl` (or :kbd:`Cmd` on macOS). This will create a getter:"
+"If instead reading this value is desired, drag the node again but "
+"hold :kbd:`Ctrl` (or :kbd:`Cmd` on macOS). This will create a getter:"
 msgstr ""
 "Si en cambio deseas leer este valor, arrastra el nodo de nuevo pero mantén "
 "presionada la tecla :kbd:`Ctrl` (o :kbd:`Cmd` en macOS). Esto creará un "
@@ -699,8 +699,8 @@ msgid ""
 "functions, but others can be useful helpers. Make sure to take a look at the "
 "list at some point."
 msgstr ""
-"Hay una lista de utilidades integradas. La lista es casi idéntica a la de :"
-"ref:`GDScript<class_@GDScript>`. La mayoría de ellos son funciones "
+"Hay una lista de utilidades integradas. La lista es casi idéntica a la "
+"de :ref:`GDScript<class_@GDScript>`. La mayoría de ellos son funciones "
 "matemáticas, pero otras pueden ser útiles para facilitar operaciones "
 "comunes. Asegúrate de echar un vistazo a la lista en algún momento."
 

@@ -2,20 +2,20 @@
 # Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
 # This file is distributed under the same license as the Godot Engine package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine 3.6\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-15 20:20-0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-03-30 23:07-0300\n"
+"Last-Translator: Juan Matías Olmos <elterraplanista@yahoo.com>\n"
+"Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "Using MultiMeshInstance"
 msgstr "Usando MultiMeshInstance"
@@ -171,8 +171,12 @@ msgid ""
 "source mesh will be placed over the target mesh. If you are satisfied with "
 "the result, you can delete the mesh instance used as the source mesh."
 msgstr ""
-"La cantidad de instancias de malla colocadas sobre la superficie del "
-"objetivo."
+"Seleccione la superficie de destino. En el caso del árbol, este debería ser "
+"el nodo del paisaje (landscape). El mesh de origen debe ser el nodo del "
+"árbol. Ajuste los demás parámetros según su preferencia. Presione "
+"``Populate`` (Poblar) y se colocarán múltiples copias del mesh de origen "
+"sobre el mesh de destino. Si está satisfecho con el resultado, puede "
+"eliminar la instancia de mesh utilizada como origen."
 
 msgid "The end result should look like this:"
 msgstr "El resultado final debería ser así:"
