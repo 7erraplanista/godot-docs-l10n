@@ -275,4 +275,4 @@ msgstr ""
 "nativo haría. Sin embargo, esto aún no se ha implementado."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

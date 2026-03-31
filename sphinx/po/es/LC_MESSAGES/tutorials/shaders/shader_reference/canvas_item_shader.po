@@ -550,4 +550,4 @@ msgstr ""
 "no se usa, la función de luz es ignorada."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

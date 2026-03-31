@@ -143,4 +143,4 @@ msgstr ""
 "objetos, pero para unos pocos miles, GDScript debería ser suficiente."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -354,4 +354,4 @@ msgstr ""
 "podrías decidir configurar en ``_process()`` e interpolar manualmente."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

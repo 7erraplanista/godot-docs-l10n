@@ -89,4 +89,4 @@ msgstr ""
 "evita la firma de código y las comprobaciones de antivirus."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

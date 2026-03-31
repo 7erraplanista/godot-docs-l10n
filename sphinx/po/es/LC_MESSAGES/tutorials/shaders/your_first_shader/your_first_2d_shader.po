@@ -387,7 +387,7 @@ msgstr ""
 "thebookofshaders.com>`_."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"
 
 #~ msgid ""
 #~ ":ref:`CanvasItem <doc_canvas_item_shader>` shaders are used to draw all 2D"

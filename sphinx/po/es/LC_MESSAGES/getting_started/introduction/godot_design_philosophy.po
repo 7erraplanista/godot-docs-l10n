@@ -422,4 +422,4 @@ msgstr ""
 "interfaces sobre tu mundo 3D."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

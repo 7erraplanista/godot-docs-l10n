@@ -1100,4 +1100,4 @@ msgstr ""
 "profundidad pero no en color, como grietas en el suelo)."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

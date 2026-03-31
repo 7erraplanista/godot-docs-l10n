@@ -447,4 +447,4 @@ msgstr ""
 "para el objeto Resource ya que los tipos son incompatibles."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

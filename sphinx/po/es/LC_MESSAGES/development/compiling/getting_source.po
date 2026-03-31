@@ -111,4 +111,4 @@ msgstr ""
 "sección de compilado de Godot <doc_introduction_to_the_buildsystem>`."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -570,4 +570,4 @@ msgstr ""
 "de fotograma no mejoró porque estamos limitados por la GPU."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

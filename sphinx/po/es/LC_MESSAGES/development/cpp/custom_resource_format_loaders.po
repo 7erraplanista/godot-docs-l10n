@@ -200,4 +200,4 @@ msgid "Then attach the following script to any node::"
 msgstr "Posteriormente añádele el siguiente script a cualquier nodo::"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

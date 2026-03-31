@@ -378,4 +378,4 @@ msgstr ""
 "estos nunca se compilan en el archivo MO en primer lugar."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

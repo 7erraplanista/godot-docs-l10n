@@ -253,4 +253,4 @@ msgstr ""
 "llamado ``Sound``, llamando a ``get_node(\"/root/Sound\")``."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

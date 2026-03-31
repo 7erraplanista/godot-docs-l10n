@@ -2212,4 +2212,4 @@ msgid "Zulu (South Africa)"
 msgstr "Zulú (Sudáfrica)"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

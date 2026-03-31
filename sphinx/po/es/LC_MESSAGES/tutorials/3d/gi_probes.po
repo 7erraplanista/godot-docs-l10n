@@ -295,4 +295,4 @@ msgstr ""
 "cono de vóxel de menor calidad a cambio de un mayor rendimiento."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

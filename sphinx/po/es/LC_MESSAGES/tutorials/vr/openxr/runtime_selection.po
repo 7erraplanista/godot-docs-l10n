@@ -96,4 +96,4 @@ msgstr ""
 "para más información sobre cómo habilitar el complemento."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

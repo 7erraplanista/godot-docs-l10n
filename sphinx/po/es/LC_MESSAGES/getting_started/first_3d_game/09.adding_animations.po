@@ -542,4 +542,4 @@ msgid "And the *Mob*'s script."
 msgstr "Y el script *Mob*."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

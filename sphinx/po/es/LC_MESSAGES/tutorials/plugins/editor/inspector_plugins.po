@@ -212,4 +212,4 @@ msgstr ""
 "para enteros con un :ref:`class_Button` que genere valores aleatorios."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

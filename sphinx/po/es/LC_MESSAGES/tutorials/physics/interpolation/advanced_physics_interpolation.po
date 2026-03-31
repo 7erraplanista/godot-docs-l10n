@@ -307,4 +307,4 @@ msgid "Full details are in the :ref:`MultiMesh<class_MultiMesh>` documentation."
 msgstr "Vea los detalles en la documentación :ref:`Using MultiMesh <doc_using_multimesh>`."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -131,4 +131,4 @@ msgstr ""
 "rotar el nodo conectado a la malla utilizando el método Spatial estándar."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -220,4 +220,4 @@ msgstr ""
 "enseñe teoría matemática en la sección de matemáticas."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

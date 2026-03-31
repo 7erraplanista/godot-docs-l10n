@@ -276,4 +276,4 @@ msgstr ""
 "Asegúrate de hacer clic en **Reimportar** después de cambiar esas opciones."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

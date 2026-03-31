@@ -158,4 +158,4 @@ msgstr ""
 "para muchos otros patrones de juego comunes."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

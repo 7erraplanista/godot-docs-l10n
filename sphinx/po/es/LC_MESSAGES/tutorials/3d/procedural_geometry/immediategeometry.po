@@ -93,4 +93,4 @@ msgid "The example code below draws a single triangle."
 msgstr "El ejemplo de código siguiente dibuja un triángulo simple."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

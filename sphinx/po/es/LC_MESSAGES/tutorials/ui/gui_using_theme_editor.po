@@ -298,4 +298,4 @@ msgstr ""
 "dejará vacíos, creando una plantilla de un tema de esta manera."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

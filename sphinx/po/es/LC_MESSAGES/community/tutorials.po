@@ -305,4 +305,4 @@ msgstr ""
 "<https://godot-engine.zeef.com/andre.antonio.schmitz>`_"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

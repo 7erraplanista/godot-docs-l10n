@@ -21,4 +21,4 @@ msgid "Input and Output (I/O)"
 msgstr "Entrada y Salida (E/S)"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

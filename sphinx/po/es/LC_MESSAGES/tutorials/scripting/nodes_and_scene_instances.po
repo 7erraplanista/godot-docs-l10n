@@ -242,4 +242,4 @@ msgstr ""
 "para crear rápidamente varias instancias de enemigos o balas."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

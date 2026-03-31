@@ -969,4 +969,4 @@ msgstr ""
 "sido fusionada o cerrada."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

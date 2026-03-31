@@ -1574,4 +1574,4 @@ msgid "Sum of absolute derivative in ``x`` and ``y``"
 msgstr "Suma del derivado absoluto en ``x`` e ``y``"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

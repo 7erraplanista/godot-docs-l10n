@@ -640,4 +640,4 @@ msgid "8..20+length\\*16"
 msgstr "8..20+longitud\\*16"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

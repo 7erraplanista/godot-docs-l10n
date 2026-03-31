@@ -105,4 +105,4 @@ msgstr ""
 "lo que no es necesario realizar ninguna otra configuración."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

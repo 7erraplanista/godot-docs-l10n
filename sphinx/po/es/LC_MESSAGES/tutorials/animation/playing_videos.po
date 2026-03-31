@@ -513,4 +513,4 @@ msgstr ""
 "la fuente se grabó a una resolución superior a 720p:"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

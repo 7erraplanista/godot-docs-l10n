@@ -21,4 +21,4 @@ msgid "Oculus mobile plugin (deprecated)"
 msgstr "Plugin de Oculus mobile (deprecado)"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

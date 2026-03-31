@@ -474,4 +474,4 @@ msgstr ""
 "indicará el motivo y podrá volver a enviarlo con los cambios oportunos."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

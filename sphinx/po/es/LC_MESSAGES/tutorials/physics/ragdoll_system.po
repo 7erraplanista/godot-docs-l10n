@@ -200,4 +200,4 @@ msgstr ""
 "lee :ref:`doc_physics_introduction_collision_layers_and_masks`."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -474,4 +474,4 @@ msgstr ""
 "Tipos más complejos de estructuras de datos todavía no están soportados."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -2155,7 +2155,7 @@ msgstr ""
 "un error con la aserción."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"
 
 #~ msgid "Editor helper for debugger breakpoints."
 #~ msgstr "Editor helper para depurar puntos de ruptura."

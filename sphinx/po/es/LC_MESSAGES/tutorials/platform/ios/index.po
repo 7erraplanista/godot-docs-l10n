@@ -20,4 +20,4 @@ msgid "iOS plugins"
 msgstr "Plugins de IOS"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

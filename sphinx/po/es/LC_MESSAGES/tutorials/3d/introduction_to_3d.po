@@ -416,4 +416,4 @@ msgstr ""
 "y no más de 8 luces brillan en una sola malla."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

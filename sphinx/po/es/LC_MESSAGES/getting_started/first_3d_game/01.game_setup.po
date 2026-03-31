@@ -365,4 +365,4 @@ msgstr ""
 "escena del jugador y el movimiento base."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

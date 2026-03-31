@@ -43,4 +43,4 @@ msgstr ""
 "su lugar, especialmente si tienes intención de migrar tu proyecto a Godot 4."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

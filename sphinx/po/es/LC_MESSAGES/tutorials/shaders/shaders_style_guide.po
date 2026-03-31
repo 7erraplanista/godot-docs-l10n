@@ -317,4 +317,4 @@ msgstr ""
 "demasiado para encontrar dónde fue declarada la variable."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

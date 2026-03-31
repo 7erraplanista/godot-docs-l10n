@@ -586,4 +586,4 @@ msgstr ""
 "rendimiento al tiempo que reduce el temblor."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

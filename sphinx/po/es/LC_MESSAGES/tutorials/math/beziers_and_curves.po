@@ -317,4 +317,4 @@ msgid "And the output will, then, move at constant speed:"
 msgstr "Y la salida, entonces, se moverá a velocidad constante:"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

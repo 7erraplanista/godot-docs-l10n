@@ -301,4 +301,4 @@ msgstr ""
 "canales de la comunidad de 'Godot' <https://godotengine.org/community>`__."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

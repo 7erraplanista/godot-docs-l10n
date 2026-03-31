@@ -492,4 +492,4 @@ msgstr ""
 "transformación en lugar de modificar los puntos siempre que sea posible."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

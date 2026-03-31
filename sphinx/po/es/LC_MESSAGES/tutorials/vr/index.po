@@ -21,4 +21,4 @@ msgid "XR (AR/VR)"
 msgstr "XR (AR/VR)"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -504,4 +504,4 @@ msgstr ""
 "dinámica, la vinculación estática es la única opción en esa plataforma."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

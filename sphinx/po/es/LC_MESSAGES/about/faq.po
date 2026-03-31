@@ -1241,7 +1241,7 @@ msgstr ""
 "godotengine.org/contact>`_."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"
 
 #~ msgid ""
 #~ "That said, we wouldn't recommend using Godot to create a *mobile* "

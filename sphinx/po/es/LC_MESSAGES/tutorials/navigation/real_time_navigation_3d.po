@@ -239,4 +239,4 @@ msgstr ""
 "<class_PoolVector3Array>`. en blanco."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

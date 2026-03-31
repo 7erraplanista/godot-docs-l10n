@@ -223,4 +223,4 @@ msgstr ""
 "de tontos es permitir solamente nombres de archivos y rutas en minúsculas."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

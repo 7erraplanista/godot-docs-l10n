@@ -168,4 +168,4 @@ msgstr ""
 "para conseguir el efecto que desees al hacer tu juego."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

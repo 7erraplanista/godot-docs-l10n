@@ -947,4 +947,4 @@ msgid "Specular light result."
 msgstr "Resultado de la luz especular."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

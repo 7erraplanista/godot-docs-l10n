@@ -592,4 +592,4 @@ msgstr ""
 "una pista de transformación es 1.0."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

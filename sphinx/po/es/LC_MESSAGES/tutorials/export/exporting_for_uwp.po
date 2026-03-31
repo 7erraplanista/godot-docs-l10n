@@ -218,4 +218,4 @@ msgstr ""
 "de versión en el nuevo paquete o primero desinstalar el paquete anterior."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

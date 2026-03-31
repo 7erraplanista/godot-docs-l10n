@@ -156,4 +156,4 @@ msgstr ""
 "otros elementos de la interfaz de usuario."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

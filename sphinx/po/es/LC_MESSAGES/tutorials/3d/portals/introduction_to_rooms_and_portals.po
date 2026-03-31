@@ -157,4 +157,4 @@ msgstr ""
 "más tiempo del que se dispone en un game jam corto."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

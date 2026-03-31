@@ -518,4 +518,4 @@ msgstr ""
 "completo y pondrás en práctica todo lo que has aprendido hasta ahora."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -52,4 +52,4 @@ msgstr ""
 "pequeño, más rápido y no contiene el editor ni el depurador."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

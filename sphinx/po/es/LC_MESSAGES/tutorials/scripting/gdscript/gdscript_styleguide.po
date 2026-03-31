@@ -650,4 +650,4 @@ msgstr ""
 "tipo<doc_gdscript_static_typing_safe_lines>` que la primera."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

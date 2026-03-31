@@ -129,4 +129,4 @@ msgstr ""
 "es un esfuerzo colosal y continuo del cual puedes ser parte."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

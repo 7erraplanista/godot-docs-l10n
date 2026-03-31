@@ -613,4 +613,4 @@ msgid "It affects the blockyness of the shadow outline:"
 msgstr "Afecta al bloqueo del contorno de la sombra:"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

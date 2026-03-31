@@ -246,4 +246,4 @@ msgstr ""
 "(que está por fuera del alcance de este tutorial)."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

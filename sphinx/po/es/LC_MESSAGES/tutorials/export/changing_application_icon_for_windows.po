@@ -219,4 +219,4 @@ msgstr ""
 "``ie4uinit.exe -ClearIconCache`` o ``ie4uinit.exe -show``."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

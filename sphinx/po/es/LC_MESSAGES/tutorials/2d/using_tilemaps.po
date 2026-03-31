@@ -661,4 +661,4 @@ msgstr ""
 "menú de \"TileMap\" en la parte superior derecha."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

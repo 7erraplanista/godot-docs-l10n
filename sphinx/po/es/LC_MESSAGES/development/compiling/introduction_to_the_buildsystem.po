@@ -529,4 +529,4 @@ msgstr ""
 "más fácil para configurar esto."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

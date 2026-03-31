@@ -163,4 +163,4 @@ msgid "And the output will be ``is_spoken: True`` if the text is spoken."
 msgstr "Y la salida será ``is_spoken: True`` si el texto es hablado."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

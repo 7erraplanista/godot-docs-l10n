@@ -473,4 +473,4 @@ msgstr ""
 "features-3d>`."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

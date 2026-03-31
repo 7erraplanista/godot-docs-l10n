@@ -218,4 +218,4 @@ msgstr ""
 "elegante o poco limpio)."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

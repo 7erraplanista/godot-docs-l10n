@@ -597,7 +597,7 @@ msgstr ""
 "océano de olas en movimiento."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"
 
 #~ msgid ""
 #~ ":ref:`PrimitiveMeshes <class_primitivemesh>`, like PlaneMesh, only have "

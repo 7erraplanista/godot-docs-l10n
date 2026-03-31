@@ -480,4 +480,4 @@ msgstr ""
 "`Godot Github <https://github.com/godotengine/godot/issues>`_."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -441,4 +441,4 @@ msgstr ""
 "física deseado como nodo secundario de este nodo."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

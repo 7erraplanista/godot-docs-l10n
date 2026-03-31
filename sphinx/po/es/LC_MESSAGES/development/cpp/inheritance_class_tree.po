@@ -39,4 +39,4 @@ msgid "Source files: :download:`class_tree.zip <files/class_tree.zip>`."
 msgstr "Archivos fuente: :download:`class_tree.zip <files/class_tree.zip>`."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

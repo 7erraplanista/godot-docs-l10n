@@ -219,4 +219,4 @@ msgid "More on that will be explained later in this document."
 msgstr "Más sobre esto se explicará más adelante en este documento."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

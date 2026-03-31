@@ -471,4 +471,4 @@ msgid "Hi, Godette v3.11"
 msgstr "Hola, Godette v3.11"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

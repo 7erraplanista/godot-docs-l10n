@@ -58,4 +58,4 @@ msgstr ""
 "seleccionado, la notarización no es compatible y debería estar desactivada."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

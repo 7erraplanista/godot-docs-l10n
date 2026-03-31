@@ -489,4 +489,4 @@ msgstr ""
 "técnica de interpolación personalizada puede ser una opción más adecuada."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

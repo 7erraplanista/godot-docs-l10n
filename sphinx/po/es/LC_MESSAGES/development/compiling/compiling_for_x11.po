@@ -408,4 +408,4 @@ msgstr ""
 "será tan grande como con Pyston «completo»."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

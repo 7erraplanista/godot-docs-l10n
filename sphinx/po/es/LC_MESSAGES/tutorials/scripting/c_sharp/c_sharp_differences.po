@@ -541,4 +541,4 @@ msgid "``inst2dict``"
 msgstr "``inst2dict``"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

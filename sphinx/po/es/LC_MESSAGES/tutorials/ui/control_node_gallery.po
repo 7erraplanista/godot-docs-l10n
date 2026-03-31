@@ -33,4 +33,4 @@ msgstr ""
 "projects/tree/3.5/gui/control_gallery>`__."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

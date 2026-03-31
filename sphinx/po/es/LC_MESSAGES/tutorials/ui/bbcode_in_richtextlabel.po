@@ -663,4 +663,4 @@ msgstr ""
 "Esto agregará unos nuevos comandos BBCode que pueden ser usados de este modo:"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

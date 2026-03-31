@@ -124,4 +124,4 @@ msgstr ""
 "``add_vertex()`` (si no está indexado) o ``add_index()`` (si está indexado)."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

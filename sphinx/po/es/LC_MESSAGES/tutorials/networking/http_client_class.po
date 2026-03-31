@@ -54,4 +54,4 @@ msgid "It will connect and fetch a website."
 msgstr "Se conectará y buscará un sitio web."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

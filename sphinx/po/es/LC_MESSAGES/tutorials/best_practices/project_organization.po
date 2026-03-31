@@ -221,4 +221,4 @@ msgstr ""
 "después reinicia cuando el sistema pregunte::"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

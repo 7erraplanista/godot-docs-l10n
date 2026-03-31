@@ -124,7 +124,7 @@ msgstr ""
 "usar dependerá de cada caso."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"
 
 #~ msgid "The custom image **must** be less than 256x256."
 #~ msgstr "La imagen personalizada **debe** ser menor a 256x256."

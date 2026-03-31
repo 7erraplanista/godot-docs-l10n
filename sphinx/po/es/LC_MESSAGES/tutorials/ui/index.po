@@ -43,4 +43,4 @@ msgstr ""
 "nodos de control particulares."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

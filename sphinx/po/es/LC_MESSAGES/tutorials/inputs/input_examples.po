@@ -338,4 +338,4 @@ msgstr ""
 "los clics y el movimiento del ratón como eventos táctiles."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

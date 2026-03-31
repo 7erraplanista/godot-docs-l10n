@@ -66,4 +66,4 @@ msgstr ""
 "del nodo en la ruta para ``get_node()``. Por ejemplo:"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

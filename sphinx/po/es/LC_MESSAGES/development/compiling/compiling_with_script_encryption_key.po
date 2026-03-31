@@ -120,4 +120,4 @@ msgstr ""
 "los scripts al exportar, pero no se pueden leer en tiempo de ejecución."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

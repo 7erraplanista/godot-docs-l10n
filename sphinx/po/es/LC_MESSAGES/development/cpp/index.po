@@ -60,4 +60,4 @@ msgstr ""
 "del motor cuando lo necesitas en tu proyecto."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

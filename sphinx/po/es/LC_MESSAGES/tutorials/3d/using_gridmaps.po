@@ -261,4 +261,4 @@ msgstr ""
 "variables de miembros."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

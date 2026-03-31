@@ -632,4 +632,4 @@ msgstr ""
 "shaders, las texturas del viewport y el procesamiento posterior."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

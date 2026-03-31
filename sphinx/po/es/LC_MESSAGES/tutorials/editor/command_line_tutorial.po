@@ -668,4 +668,4 @@ msgstr ""
 "encuentra, de la siguiente manera:"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

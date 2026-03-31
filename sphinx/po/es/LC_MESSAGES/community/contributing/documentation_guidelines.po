@@ -254,7 +254,7 @@ msgstr ""
 "`Hosted Weblate <https://hosted.weblate.org/engage/godot-engine/>`_."
 
 msgid "Translation state"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"
 
 msgid ""
 "There also is the official `Godot i18n repository <https://github.com/"
@@ -287,4 +287,4 @@ msgstr ""
 "tus cambios se distribuyen bajo esta licencia."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

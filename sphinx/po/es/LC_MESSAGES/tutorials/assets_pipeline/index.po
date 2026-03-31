@@ -21,4 +21,4 @@ msgid "Assets pipeline"
 msgstr "Assets pipeline"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

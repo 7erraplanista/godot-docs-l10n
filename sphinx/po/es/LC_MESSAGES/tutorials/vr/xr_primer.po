@@ -470,4 +470,4 @@ msgstr ""
 "utilizan algún buen truco óptico antiguo."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

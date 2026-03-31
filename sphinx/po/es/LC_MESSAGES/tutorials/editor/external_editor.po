@@ -149,4 +149,4 @@ msgid "`Emacs <https://github.com/godotengine/emacs-gdscript-mode>`_"
 msgstr "`Emacs <https://github.com/godotengine/emacs-gdscript-mode>`_"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

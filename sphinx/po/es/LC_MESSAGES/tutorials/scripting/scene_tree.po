@@ -289,4 +289,4 @@ msgstr ""
 "y :ref:`doc_background_loading`."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

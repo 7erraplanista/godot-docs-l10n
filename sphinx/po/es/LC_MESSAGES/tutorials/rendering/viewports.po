@@ -515,4 +515,4 @@ msgstr ""
 "demo-projects/tree/3.5/viewport"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

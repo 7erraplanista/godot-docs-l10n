@@ -129,4 +129,4 @@ msgstr ""
 "vender los assets de Godot fuera de la Asset Library."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

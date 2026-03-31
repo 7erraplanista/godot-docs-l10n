@@ -375,4 +375,4 @@ msgid "Here is the complete ``Mob.gd`` script for reference."
 msgstr "Aqui está el script completo ``Mob.gd`` para referencia."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

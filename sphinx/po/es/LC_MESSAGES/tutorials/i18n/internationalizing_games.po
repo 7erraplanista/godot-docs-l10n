@@ -243,4 +243,4 @@ msgstr ""
 "locale codes <doc_locales>`."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

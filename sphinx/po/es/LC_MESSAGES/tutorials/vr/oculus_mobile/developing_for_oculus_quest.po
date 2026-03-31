@@ -205,4 +205,4 @@ msgstr ""
 "<https://github.com/GodotVR/godot_oculus_mobile>`__."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -321,4 +321,4 @@ msgstr ""
 "de un solo triángulo en un programa de modelado y úsala en MeshInstance."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

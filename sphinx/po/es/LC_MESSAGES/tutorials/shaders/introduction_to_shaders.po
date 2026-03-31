@@ -314,4 +314,4 @@ msgstr ""
 "espaciales <doc_spatial_shader>`, respectivamente."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

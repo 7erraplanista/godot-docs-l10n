@@ -234,4 +234,4 @@ msgstr ""
 "solo funcionará con Godot 3.4, 3.4.1, 3.4.2... pero no con Godot 3.3 o 3.5."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

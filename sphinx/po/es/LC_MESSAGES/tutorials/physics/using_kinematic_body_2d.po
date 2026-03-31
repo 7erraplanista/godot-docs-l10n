@@ -565,4 +565,4 @@ msgstr ""
 "en paredes usando ``is_on_wall()``, por ejemplo."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

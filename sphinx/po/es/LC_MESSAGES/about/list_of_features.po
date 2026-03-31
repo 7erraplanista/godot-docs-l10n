@@ -1518,4 +1518,4 @@ msgstr ""
 "comunidad y que pueden implementarse en futuras versiones de Godot."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -323,4 +323,4 @@ msgstr ""
 "F5` para que se inicie más rápido."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

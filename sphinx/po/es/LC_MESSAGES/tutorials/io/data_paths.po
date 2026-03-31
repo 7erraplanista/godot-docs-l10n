@@ -405,4 +405,4 @@ msgstr ""
 "otro directorio que sea de solo lectura para los usuarios regulares)."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

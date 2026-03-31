@@ -571,4 +571,4 @@ msgstr ""
 "Texture``. Se debe usar siempre el menú \"Cargar Máscara de Emisión\"."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

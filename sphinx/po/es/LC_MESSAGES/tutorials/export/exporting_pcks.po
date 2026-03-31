@@ -262,4 +262,4 @@ msgstr ""
 "importar cual ruta el desarrolador decide seguir."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

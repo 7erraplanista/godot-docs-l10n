@@ -100,4 +100,4 @@ msgstr ""
 "configurarse según las necesidades de tu proyecto."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -523,4 +523,4 @@ msgstr ""
 "rojo, azul y verde, y cambiarlos con un solo cambio en el recurso."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

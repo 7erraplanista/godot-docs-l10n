@@ -201,4 +201,4 @@ msgstr ""
 "agregar tu compañía a la lista anterior."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -120,4 +120,4 @@ msgid "Multi-threading"
 msgstr "Multihilo (Multi-threading)"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

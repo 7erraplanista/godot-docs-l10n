@@ -751,4 +751,4 @@ msgstr ""
 "extracción (Pull Request) <doc_pr_workflow>`."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

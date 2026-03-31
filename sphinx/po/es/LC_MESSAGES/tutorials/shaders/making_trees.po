@@ -145,4 +145,4 @@ msgid "https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch16.html"
 msgstr "https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch16.html"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

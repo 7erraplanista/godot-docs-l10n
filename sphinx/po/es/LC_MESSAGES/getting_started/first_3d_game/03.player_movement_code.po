@@ -434,4 +434,4 @@ msgstr ""
 "A continuación, trabajaremos en los monstruos."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

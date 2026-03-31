@@ -294,4 +294,4 @@ msgstr ""
 "using_area_2d.zip>`"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

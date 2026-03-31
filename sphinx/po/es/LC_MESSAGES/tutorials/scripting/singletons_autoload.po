@@ -319,4 +319,4 @@ msgstr ""
 "indicar al jugador que una escena está siendo cargada."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

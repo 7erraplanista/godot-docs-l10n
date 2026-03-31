@@ -690,4 +690,4 @@ msgstr ""
 "reinicio de animación se agregó en la versión 3.4."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

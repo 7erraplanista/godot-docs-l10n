@@ -227,4 +227,4 @@ msgid "Random seed used as base for random."
 msgstr "Semillas al azar usadas como base para el azar."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

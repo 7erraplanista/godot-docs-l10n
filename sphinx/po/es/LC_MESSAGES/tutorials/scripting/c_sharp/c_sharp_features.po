@@ -290,4 +290,4 @@ msgstr ""
 "github.com/godotengine/godot-demo-projects/tree/3.5/misc/os_test"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

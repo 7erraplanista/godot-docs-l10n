@@ -214,4 +214,4 @@ msgid "Here is the same code as before using this approach:"
 msgstr "Aquí está el mismo código que antes de usar este enfoque:"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

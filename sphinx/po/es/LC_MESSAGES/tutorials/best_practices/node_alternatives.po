@@ -144,4 +144,4 @@ msgstr ""
 "planea tener muchos Resource/Node en las escenas."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

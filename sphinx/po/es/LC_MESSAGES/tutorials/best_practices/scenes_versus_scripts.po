@@ -333,4 +333,4 @@ msgstr ""
 "el script se vuelve un espacio de nombres:"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -343,4 +343,4 @@ msgstr ""
 "que sea realmente un dato que pueda ser guardado."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

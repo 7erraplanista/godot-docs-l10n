@@ -1097,4 +1097,4 @@ msgstr ""
 "prefijo o sufijo ``bucle`` o ``ciclo``."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

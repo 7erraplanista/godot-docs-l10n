@@ -493,4 +493,4 @@ msgid "See :ref:`doc_editor_and_docs_localization` for more details."
 msgstr "Ver :ref:`doc_editor_and_docs_localization` para más detalles."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

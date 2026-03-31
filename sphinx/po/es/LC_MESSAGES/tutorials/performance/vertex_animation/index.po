@@ -21,4 +21,4 @@ msgid "Animating thousands of objects"
 msgstr "Animación de miles de objetos"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

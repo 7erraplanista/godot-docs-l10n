@@ -75,4 +75,4 @@ msgstr ""
 "procesar el movimiento del ratón y los cambios de posición."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

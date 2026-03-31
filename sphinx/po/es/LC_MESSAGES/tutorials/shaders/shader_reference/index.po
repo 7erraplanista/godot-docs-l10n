@@ -21,4 +21,4 @@ msgid "Shading reference"
 msgstr "Referencia de shading"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

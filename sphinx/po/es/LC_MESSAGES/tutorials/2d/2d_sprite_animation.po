@@ -359,4 +359,4 @@ msgstr ""
 "Experimenta para ver qué es lo que mejor funciona para tus necesidades."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

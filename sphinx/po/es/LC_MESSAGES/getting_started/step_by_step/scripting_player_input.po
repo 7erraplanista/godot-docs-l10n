@@ -234,4 +234,4 @@ msgstr ""
 "scripts y nodos haciendo que nuestros nodos activen código en scripts."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

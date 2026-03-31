@@ -461,4 +461,4 @@ msgstr ""
 "mejorar el rendimiento gracias a optimizaciones del compilador."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

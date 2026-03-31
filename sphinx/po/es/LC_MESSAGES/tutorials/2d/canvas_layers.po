@@ -162,4 +162,4 @@ msgstr ""
 "(ver :ref:`Node2D.z_index <class_Node2D_property_z_index>`)."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

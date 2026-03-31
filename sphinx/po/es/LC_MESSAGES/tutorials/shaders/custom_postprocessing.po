@@ -233,4 +233,4 @@ msgstr ""
 "lee :ref:`Viewports Tutorial <doc_viewports>`."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

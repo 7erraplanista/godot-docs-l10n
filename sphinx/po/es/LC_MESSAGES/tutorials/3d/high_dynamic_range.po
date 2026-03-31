@@ -252,4 +252,4 @@ msgstr ""
 "ver :ref:`doc_environment_and_post_processing``."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

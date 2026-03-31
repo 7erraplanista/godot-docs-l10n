@@ -663,4 +663,4 @@ msgid "Here is the complete ``Main.gd`` script for reference."
 msgstr "Aquí está el script completo ``Main.gd`` como referencia."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

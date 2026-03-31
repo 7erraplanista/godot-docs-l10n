@@ -229,4 +229,4 @@ msgstr ""
 "tree/3.5/misc/2.5d"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

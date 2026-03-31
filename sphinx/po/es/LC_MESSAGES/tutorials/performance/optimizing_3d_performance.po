@@ -364,4 +364,4 @@ msgstr ""
 "alrededor de ``Vector3(0, 0, 0)``."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

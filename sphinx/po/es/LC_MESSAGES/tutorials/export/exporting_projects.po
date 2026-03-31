@@ -404,4 +404,4 @@ msgstr ""
 "inicio usando el comando `` chmod + x launch.sh ``."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

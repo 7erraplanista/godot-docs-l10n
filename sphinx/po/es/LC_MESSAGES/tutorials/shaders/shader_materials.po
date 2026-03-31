@@ -158,4 +158,4 @@ msgstr ""
 "ShaderMaterial con un shader de texto, no un shader visual."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

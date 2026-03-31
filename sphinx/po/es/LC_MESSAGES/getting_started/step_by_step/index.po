@@ -45,4 +45,4 @@ msgstr ""
 "páginas que cubren un tema determinado en profundidad cuando corresponde."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

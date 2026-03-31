@@ -683,4 +683,4 @@ msgstr ""
 "AnimationTree :ref:`aquí<doc_animation_tree>`."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

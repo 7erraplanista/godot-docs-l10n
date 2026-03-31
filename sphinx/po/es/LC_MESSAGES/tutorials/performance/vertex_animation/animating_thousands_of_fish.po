@@ -481,4 +481,4 @@ msgstr ""
 "mientras se reciben los beneficios del instanciamiento."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -250,4 +250,4 @@ msgid "Have fun reading and making games with Godot Engine!"
 msgstr "¡Diviértase leyendo y haciendo juegos con Godot Engine!"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

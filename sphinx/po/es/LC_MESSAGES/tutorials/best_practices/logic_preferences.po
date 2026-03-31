@@ -261,4 +261,4 @@ msgstr ""
 "<doc_change_scenes_manually>`."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

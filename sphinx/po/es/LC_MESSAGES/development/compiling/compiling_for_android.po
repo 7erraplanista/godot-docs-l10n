@@ -399,4 +399,4 @@ msgstr ""
 "En cualquier caso, ``adb logcat`` también debería mostrar la causa del error."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

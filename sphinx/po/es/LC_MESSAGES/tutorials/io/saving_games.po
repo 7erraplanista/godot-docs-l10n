@@ -180,4 +180,4 @@ msgstr ""
 "<class_nodepath>` probablemente será inválida."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

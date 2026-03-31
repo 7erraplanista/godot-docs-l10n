@@ -2506,4 +2506,4 @@ msgstr ""
 "repositorio Godot OpenVR GitHub, en la pestaña de releases!"
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

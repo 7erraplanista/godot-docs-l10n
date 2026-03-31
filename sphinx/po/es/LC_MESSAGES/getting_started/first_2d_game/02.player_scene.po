@@ -192,4 +192,4 @@ msgstr ""
 "cuándo el jugador fue golpeado por algo."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

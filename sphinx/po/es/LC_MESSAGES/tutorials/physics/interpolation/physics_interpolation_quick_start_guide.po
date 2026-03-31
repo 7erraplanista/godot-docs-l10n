@@ -61,4 +61,4 @@ msgstr ""
 "10 para ver la diferencia con y sin interpolación."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

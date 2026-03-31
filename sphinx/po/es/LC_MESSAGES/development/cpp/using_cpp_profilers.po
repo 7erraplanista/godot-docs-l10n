@@ -365,4 +365,4 @@ msgstr ""
 "mostrar detalles para un período de tiempo específico."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

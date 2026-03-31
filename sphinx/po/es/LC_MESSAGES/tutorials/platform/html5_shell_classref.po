@@ -606,4 +606,4 @@ msgid "A variadic number of arguments to be printed as errors."
 msgstr "Un número variable de argumentos para ser impresos como errores."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

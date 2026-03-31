@@ -100,4 +100,4 @@ msgstr ""
 "fuentes de mapa de bits (bitmap fonts) ni fuentes con auto-intersección."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -426,4 +426,4 @@ msgid "Here is the complete ``Sprite.gd`` file for reference."
 msgstr "Aquí está el archivo ``Sprite.gd`` completo como referencia."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

@@ -41,4 +41,4 @@ msgstr ""
 "Asegúrate de que la casilla de verificación **Habilitar** esté marcada."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"

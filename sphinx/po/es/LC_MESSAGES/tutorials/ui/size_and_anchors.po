@@ -118,4 +118,4 @@ msgstr ""
 "más eficiente al organizar y diseñar interfaces gráficas."
 
 msgid "Translation status"
-msgstr "Estado de traducción"
+msgstr "Estado de la traducción"
